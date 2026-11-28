@@ -650,6 +650,8 @@ steady pattern and only the parts of the picture that changed are sent, so a sti
 Callers press **Q** (or Esc) to leave. Watching counts as activity (the idle timer doesn't hang up on them),
 and every viewer is logged in the Audit tab.
 
+**Test** saves the settings and connects for 30 seconds. A results box shows the address tried and what happened, updated every second: green with the live preview when pictures arrive, red with the reason (and what to check) when something is wrong.
+
 If the picture doesn't come: check the address works in a web browser on the board's PC, that the user name
 and password are right, and (MOBOTIX) that the camera allows the user to see the live image. The status line
 next to Test says what went wrong. For a refused login it shows the user name, **how many characters** the
