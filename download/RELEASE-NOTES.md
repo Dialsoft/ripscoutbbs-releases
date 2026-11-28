@@ -1,6 +1,7 @@
-**RipScout BBS 2.12.1: Teleconference tags the STS way**
+**RipScout BBS 2.13.0: Set passwords from the Control Panel**
 
-- **Callers on your board now show only their line number**, like `#4[T1]:MaxMouse)` or `#2<T1>:Marc)`. The station number goes in front only for callers on another, linked station, like `12#1[T1]:Bob)`. Your own callers appear on linked boards with your station number in front (`72#4[T1]`).
-- Join notices, the room list, the channel title and private messages all follow the same rule.
-- Still the same: `< >` for the sysop and co-sysops, `[ ]` for members, and `/T2` to change channels.
-- Includes everything from 2.12.0: **member avatars** in Who's Online, the Member List, message headers and the Control Panel.
+- **Users tab > Password...** opens a password window for that member, with two choices:
+  - **Temporary password:** they log in with it once and must choose their own right away. Leave the box blank and the board makes one up (like `kite-4821-moss`) and shows it to you, or type your own.
+  - **Set password:** a permanent password they keep; nothing asks them to change it.
+- **Make one up** fills in a random easy-to-read password, **Show** reveals what you typed, and a strength bar uses the same scoring as signup (8 or more characters).
+- Every change goes in the Audit trail (the password itself is never recorded).

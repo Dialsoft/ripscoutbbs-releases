@@ -80,7 +80,7 @@ nobody else, on the network or on this PC, can use it. Hover over anything for a
 | Tab | What it does |
 |---|---|
 | Dashboard | Callers online (with Page and Disconnect), broadcast to everyone, calls today and in total, members, messages, uptime, a 14-day calls chart, and the addresses callers can use |
-| Users | Search accounts, change security levels, lock or unlock, reset passwords, reset two-factor (2FA), delete |
+| Users | Search accounts, change security levels, lock or unlock, set passwords (temporary or permanent, see below), reset two-factor (2FA), remove avatar pictures, delete |
 | Settings | Every board setting (including the finger port), System News and Board Rules. Saving applies them live |
 | Files | The File Libraries: drag files from Windows onto the box to add them, write descriptions, delete, make new libraries, scan folders |
 | Networks | FTN echomail (address, hub, passwords, Poll now, AreaFix) and Usenet (news server, login, Check now, Add group), each with a log of recent calls |
@@ -89,6 +89,16 @@ nobody else, on the network or on this PC, can use it. Hover over anything for a
 | Updates | Version, latest on GitHub, the update setting (Ask me first / Automatic / Off), What's new, Check now, Install now |
 | Audit | The audit trail: filter by kind, search, and save as CSV (see *Audit Trail* below) |
 | Log | Everything logged since startup (also saved in `RipscoutBBS.log`) |
+
+**Setting a member's password from the Control Panel.** On the Users tab, click **Password...** on the
+member's row. Choose one:
+- **Temporary password:** the member logs in with it once and must choose their own password straight away.
+  Leave the box blank and the board makes one up (like `kite-4821-moss`) and shows it to you, or type one.
+- **Set password:** the member keeps this password; nothing asks them to change it.
+
+**Make one up** fills in a random easy-to-read password, **Show** reveals what you typed, and the bar shows
+its strength. Passwords need 8 or more characters, the same rule as signup. Either way the change is
+recorded in the Audit trail (never the password itself).
 
 The first time it runs, RipscoutBBS creates a folder named `RipscoutBBS-data` next to the EXE. Everything
 the board remembers is in that folder (see section 14). To back up the board, copy that folder.
