@@ -409,6 +409,37 @@ Link your Teleconference with other boards running RipscoutBBS, so callers on al
 3. Both boards keep trying to connect every 30 seconds. The list shows **LINKED** when it's up, and the
    Control Panel dashboard shows it too.
 
+**STS commands.** Teleconference understands the STS command set (the letters and wording of the original
+Synergy Teleconferencing System). Type `/?` in chat for the list, and `/P?`, `/S?`, `/X?`, `/N?`, `/U?`, `/E?`,
+`/C?`, `/T?` or `/K?` for each group. Lines are this board's nodes (`/P4 hi` or `/#4 hi`); a caller on a
+linked station is `72#4`.
+
+| Command | What it does |
+|---|---|
+| `/Hname` | Chat under another handle for this visit |
+| `/S`, `/SS`, `/SC` | Callers online (with line, channel, account, minutes and flags), short list, your channel |
+| `/SM`, `/SMnnn` | Member list (15 at a time, from account #nnn) |
+| `/Snnn` | Account #nnn's autobiography (their finger plan) |
+| `/ST`, `/$`, `/U` | The time, your account, your chat settings |
+| `/UA text` | Set your autobiography |
+| `/T`, `/Tn`, `/C` | List channels, tune to channel n (1-98), show your channel |
+| `/Pn msg`, `/Pn,m msg`, `/P72#4 msg` | Private to a line, two lines, a line on a linked station |
+| `/P#nnn msg` | Private to account #nnn, whichever line they are on |
+| `/P$ msg`, `/P[ msg` | Private to everyone (or every member) on your channel |
+| `/P*n`, `/P*` | Auto-private: everything you type goes privately to line n; `/P*` cancels |
+| `/Xn`, `/X` | Squelch (hide private messages from) line n, or everyone |
+| `/Nn`, `/N(` | Neutralize (hide chat lines from) line n, or all non-members |
+| `/E`, `/EC` | Read your next new email in chat, count new email |
+| `/Ennn msg`, `/ER msg` | Email account #nnn, reply to the last email read |
+| `/me action`, `/Q` | Act something out, leave Teleconference |
+
+Sysop and co-sysops also have `/Kn` (disconnect line n), `/KnW` (disconnect after a 30-second warning),
+`/Jn` (jail line n on channel T99, or release them), `/Jnyy` (jail for yy minutes) and, for the sysop, `/Gnyy`
+(give line n security level yy: 10, 20, 50 or 90). Nobody can use these on someone of their own level or
+higher, except the sysop, and each one is recorded in the Audit trail. Squelch and neutralize follow the
+person (not the line number) and last for that visit; squelching also hides that person's private messages
+outside Teleconference. Members, for `/P[` and `/N(`, are accounts at level Validated or above.
+
 **Line tags, STS style.** Every chat line starts with the speaker's tag:
 
     #4[T1]:MaxMouse) hello everybody
