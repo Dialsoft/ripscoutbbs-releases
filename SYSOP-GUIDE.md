@@ -635,7 +635,7 @@ while it's turned on, **Live Camera** appears on the Main Menu for members allow
 | Name | Shown at the top of the screen, e.g. "BMX track". |
 | Camera type | **MOBOTIX** (Q24, M24, Q25, M16 ...: the board asks for `/control/faststream.jpg`), **Axis** (`/axis-cgi/mjpg/video.cgi`), or **Other camera**: paste its MJPEG address or a snapshot address (a still picture fetched again and again). |
 | Camera address | The camera's IP address or name, as you type it into a browser (add `:port` if it isn't 80). |
-| User name / Password | The camera's login. Basic and Digest logins both work. Best: a camera user that can only view (MOBOTIX: Admin Menu > Users and Passwords, group "guests"). The password stays in the board's settings file and is never shown on the Control Panel. |
+| User name / Password | The camera's login. Basic and Digest (MD5 or SHA-256) logins both work. Best: a camera user that can only view (MOBOTIX: Admin Menu > Users and Passwords, group "guests"). The password stays in the board's settings file and is never shown on the Control Panel. |
 | Who can watch | The lowest member level that sees it (every member, validated, trusted, co-sysops, or only you). |
 | Picture | **Standard** (blocks of 4 x 3 pixels, about 50-150 KB a second) or **Sharp** (2 x 2, about 3 times the detail and data). Callers can switch with **S** while watching. |
 | Frames a second | The most pictures a second taken from the camera (1-15, default 8). Slow connections get fewer automatically. |
@@ -652,7 +652,19 @@ and every viewer is logged in the Audit tab.
 
 If the picture doesn't come: check the address works in a web browser on the board's PC, that the user name
 and password are right, and (MOBOTIX) that the camera allows the user to see the live image. The status line
-next to Test says what went wrong.
+next to Test says what went wrong. For a refused login it shows the user name, **how many characters** the
+saved password has (so you can spot a missing or extra character without the password being shown), and what
+kind of login the camera asked for, for example `Digest (MD5) realm "MOBOTIX Camera User"`.
+
+How the board logs in to the camera:
+- It answers whichever login the camera asks for: Basic, or Digest with MD5 or SHA-256. It never sends the
+  password before the camera asks.
+- If a pasted password picked up a space at either end, the board also tries it without the spaces.
+- **MOBOTIX:** if the live stream address (`/control/faststream.jpg`) refuses, the board switches to the
+  camera's picture API (`/record/current.jpg`, one picture after another). It is a little slower but works
+  with ordinary view access.
+- After a refused login the board does not keep retrying every few seconds (some cameras block an address
+  after repeated failed logins). It waits until you **Save** new settings or click **Test**, or 2 minutes.
 
 ## Avatars
 

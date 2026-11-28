@@ -1,7 +1,8 @@
-**RipScout BBS 2.13.0: Set passwords from the Control Panel**
+**RipScout BBS 2.13.1: Live Camera login fixes**
 
-- **Users tab > Password...** opens a password window for that member, with two choices:
-  - **Temporary password:** they log in with it once and must choose their own right away. Leave the box blank and the board makes one up (like `kite-4821-moss`) and shows it to you, or type your own.
-  - **Set password:** a permanent password they keep; nothing asks them to change it.
-- **Make one up** fills in a random easy-to-read password, **Show** reveals what you typed, and a strength bar uses the same scoring as signup (8 or more characters).
-- Every change goes in the Audit trail (the password itself is never recorded).
+- **The board answers the camera's own login request.** It no longer sends the password before the camera asks, which a camera set to Digest login could count as a failed login.
+- **More login types:** Basic, and Digest with MD5 or SHA-256 (including the "-sess" variants).
+- **MOBOTIX picture API fallback:** if the live stream address refuses, the board switches to the camera's picture API (`/record/current.jpg`) automatically.
+- **Pasted passwords:** if the saved password has a space at either end, the board also tries it without the spaces.
+- **Clearer errors:** a refused login now shows the user name, how many characters the saved password has, and what kind of login the camera asked for.
+- After a refused login the board waits for you to Save or Test (or 2 minutes) instead of retrying every 5 seconds.
