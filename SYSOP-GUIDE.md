@@ -401,13 +401,16 @@ Link your Teleconference with other boards running RipscoutBBS, so callers on al
 
 **Line tags, STS style.** Every chat line starts with the speaker's tag:
 
-    72#4[T1]:MaxMouse) hello everybody
-    72#2<T1>:Marc) welcome!
+    #4[T1]:MaxMouse) hello everybody
+    #2<T1>:Marc) welcome!
+    12#1[T1]:Bob) hi from the other board
 
-`72` is the board's **station number** (Control Panel > Settings > *Station number*), `#4` the caller's line,
-and `T1` the channel. The brackets show rank: `< >` for the sysop and co-sysops, `[ ]` for members. Callers on
-linked boards show their own board's station number (`12#1[T1]:Bob)`), so give every board on a link network
-its own number. A linked board running a version before 2.10 shows as a letter instead (`A07`).
+`#4` is the caller's line (node) and `T1` the channel. The brackets show rank: `< >` for the sysop and
+co-sysops, `[ ]` for members. Callers on this board are just their line number. As on STS, a station number
+goes in front only for callers on another, linked station: Bob above is on line 1 of station 12. Your callers
+show up the same way on the other boards, with your **station number** in front (Control Panel > Settings >
+*Station number*), so give every board on a link network its own number. A linked board running a version
+before 2.10 shows as a letter instead (`A07`).
 
 **Channels.** Everyone starts on channel T1. `/T2` tunes to channel 2 (1-99); each channel is its own room,
 across linked boards too. `/T` says which channel you're on, and `/who` lists everyone on every channel.
