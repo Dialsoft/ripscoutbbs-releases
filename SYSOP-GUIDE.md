@@ -221,6 +221,42 @@ Click a row (or press its letter) to change it.
 | Finger server port | 79 is standard; 0 turns finger off. See *Finger* below |
 | Theme pack | How the board looks: Generic or BMX, with a preview of each. See *Theme packs* above |
 
+### Limits & timing (Control Panel > Settings)
+Keep times, space limits and quotas, so nobody can fill up the board or the PC. Leave a box blank for the
+default. Everything is live, and the clean-up (keep times and board limits) runs every hour and is noted in
+the Audit trail. You and co-sysops skip the per-member quotas (uploads, letters a day, chat flood), but not the
+disk and library limits.
+
+| Setting | Default | What it does |
+|---|---|---|
+| Update check interval | 6 hours | How often the board looks for a new RipScout version |
+| Minimum password length | 8 | Shortest password anyone can choose (signup, Change Password, Users tab) |
+| Longest message | 200 lines | Longest board post or email |
+| Chat history | 60 lines | Lines each Teleconference channel shows newcomers |
+| Notification time | 8 seconds | How long pop-up notifications stay up |
+| Audit entries kept | 5000 | Older entries are dropped |
+| Default jail time | 1440 minutes | STS `/Jn` with no time given |
+| Avatar picture uploads / largest avatar | Allowed / 5 MB | Turn picture uploads off to allow name patterns only |
+| STS chat handles | Allowed | `/H` handles on or off |
+| Camera test length | 30 seconds | How long the Camera tab's Test runs |
+| Keep Inbox letters / Keep Sent Items | forever | Letters are deleted for good this many days after they were sent |
+| Empty Deleted Items after | 30 days | Counted from when the letter was deleted |
+| Most letters in an Inbox | 500 | A full Inbox turns new letters down (the sender is told) |
+| Letters a member may send a day | 50 | Stops junk mail |
+| Uploads per member a day | 500 MB | All their uploads in any 24 hours together |
+| All of one member's files | no limit | Their total space in the file libraries |
+| All file libraries together | no limit | When reached, nobody can upload until files are removed |
+| Keep this much disk space free | 2 GB | Uploads stop before the disk gets this full |
+| Keep board messages / Most messages per board | forever / no limit | Old messages (or the oldest over the limit) are removed |
+| Chat lines per 10 seconds | 8 | Flood control in Teleconference |
+| New accounts per address a day | 3 | Your own network is exempt; refusals go in the Audit trail |
+
+Every upload is checked **before any of it is sent**: the file's size (which Zmodem announces first) must fit
+the largest-file setting (Board Settings > Max upload), the member's daily and total quotas, the library
+limit and the free disk space. A file that doesn't fit is turned down with the reason, and a transfer is cut
+off if it ever goes past what was allowed (even if the caller's program didn't say how big it was). Email is
+plain text with no attachments, so pictures can't be sent by email at all.
+
 ### Message Areas
 **Add Area**, or click an area to rename it, change its description, change its read/post levels
 (click to cycle), or delete it with all of its messages. **Echo Tag** shares the area with an FTN network,
@@ -350,11 +386,13 @@ New versions of RipscoutBBS are published on its download page on GitHub (`Dials
 every version newer than yours, newest first, so you can read exactly what an update brings before installing.
 If you skip versions, the notes of all of them are there.
 
-- **Install Now** installs the downloaded version. It offers What's New first. Everyone online gets the
+- **Install Now** installs the downloaded version. It offers What's New first. **If nobody is online, it
+  installs right away** - there is no one to warn. Otherwise everyone online gets the
   **caller notice** (below) as a notification on whatever screen they're on. When the warning time is up, they
   see "Installing version ... now. Please call back in a minute!" and are disconnected while the board restarts.
 - **Caller notice** (Sysop Admin > Updates > Caller Notice, or the *Caller notice* box on the Control Panel's
-  Updates tab): the message callers get before an update, and the **warning time** (5-600 seconds, default 30).
+  Updates tab): the message callers get before an update, and the **warning time** (0-600 seconds, default 30; 0 = no
+  warning, install at once).
   The default message is *"The BBS is installing new version {version}. You'll be disconnected in {seconds}
   seconds - please call back in a minute!"*. In your own message, `{version}` becomes the new version,
   `{seconds}` the warning time, `{board}` your BBS name and `{current}` the version running now. Both screens
