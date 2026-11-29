@@ -1,13 +1,14 @@
-**RipScout BBS 2.16.0: Limits & timing**
+**RipScout BBS 2.17.0: Languages, About & Privacy**
 
-**Updates**
-- **Install now installs right away when nobody is online.** There is no one to warn, so there's no wait.
-- The **warning time** can now be 0 (install at once even with callers online). It was 5 at the least.
+**New: five languages.** Callers can use the board in **English, Spanish, French, German or Italian**.
+- Callers pick theirs in **Your Settings > Language** or **About > Language** (even before logging in). It's saved with their account.
+- **Control Panel > Settings > Board language** sets what guests see. Live.
+- Menus, buttons, dialogs, help lines, notices, the signup wizard, chat's STS help and the Privacy Policy are translated. What people write and your own content stay as written; Sysop Admin and the Control Panel stay in English.
+- Want to change a word? Put your own pack in the data folder's `languages` folder and click **Reload packs**.
+- These five fit the RIP screen font. Languages with other letters (Portuguese, Danish, Greek, Russian...) would show broken characters, so they aren't offered.
 
-**New: Control Panel > Settings > Limits & timing.** Leave a box blank for the default; every change is live. You and co-sysops skip the per-member quotas, but not the disk limits.
-- **Email:** keep Inbox letters and Sent Items for so many days (forever by default). Deleted Items empties itself after 30 days. An Inbox holds up to 500 letters (a full one turns new mail down), and a member can send 50 letters a day.
-- **Files and disk space:** each member can upload 500 MB a day, with an optional cap on all of a member's files and on all libraries together. Uploads stop before the disk has less than 2 GB free. **Every upload is checked before any of it is sent**, and a transfer is cut off if it goes past what was allowed.
-- **Message boards:** keep messages for so many days, and set the most messages per board (both off by default).
-- **Chat flood control:** 8 lines per 10 seconds. **Signups:** 3 new accounts per internet address a day (your own network is exempt).
-- **Also adjustable:** the update check interval, minimum password length, longest message, chat history, notification time, audit trail size, default jail time, avatar uploads (on/off and largest size), STS chat handles and the camera test length.
-- A **clean-up runs every hour** to apply the keep times, and records what it removed in the Audit trail.
+**New: About & Privacy** on the Main Menu (and **About** on the welcome screen).
+- **Privacy Policy:** written by the board from your real settings (caller locations, audit trail, chat history, keep times, linked boards, minimum age), so it stays true when you change them. Paste your own in **Control Panel > Settings > Privacy policy** if you prefer.
+- **Board Rules, Credits, Language, Contact the Sysop.**
+- **Your Data:** members can download everything the board keeps about them, or delete their own account (confirmed with their password). Both go in the Audit trail.
+- **Signup** now names the Privacy Policy, with a button to read it, and a **Minimum age** (13 by default) in Limits & timing.
