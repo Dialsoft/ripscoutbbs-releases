@@ -699,6 +699,21 @@ How the board logs in to the camera:
 - After a refused login the board does not keep retrying every few seconds (some cameras block an address
   after repeated failed logins). It waits until you **Save** new settings or click **Test**, or 2 minutes.
 
+## Email
+
+**Email** on the Main Menu is private mail between members, with three folders (tabs under the list):
+
+- **Inbox** - letters you received. Unread ones are blue with a red dot.
+- **Sent Items** - every letter you send is kept here. The **Read?** column (and "Read by ..." on the
+  letter) shows whether the recipient has opened it yet.
+- **Deleted Items** - **Delete** moves a letter here. Open it to **Restore** it to the Inbox or Sent Items,
+  or **Delete Forever**. **Empty Deleted** deletes everything in it for good (after asking).
+
+**Delete Forever** works from any folder and can't be undone. Each person files their own copy: if the sender
+deletes a letter it stays in the recipient's mailbox, and the board erases it completely only once both of
+them have deleted it for good. Letters sent before 2.15 also show in their sender's Sent Items. Members can
+also read and send email from Teleconference (`/E`, `/Ennn`, `/ER`).
+
 ## Avatars
 
 Every member has an avatar: a little 16-color picture shown beside their name in **Who's Online**, the
