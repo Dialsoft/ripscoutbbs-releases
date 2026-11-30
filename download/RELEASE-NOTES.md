@@ -1,14 +1,15 @@
-**RipScout BBS 2.17.0: Languages, About & Privacy**
+**RipScout BBS 2.18.0: Classic Doors and Sea Wolf**
 
-**New: five languages.** Callers can use the board in **English, Spanish, French, German or Italian**.
-- Callers pick theirs in **Your Settings > Language** or **About > Language** (even before logging in). It's saved with their account.
-- **Control Panel > Settings > Board language** sets what guests see. Live.
-- Menus, buttons, dialogs, help lines, notices, the signup wizard, chat's STS help and the Privacy Policy are translated. What people write and your own content stay as written; Sysop Admin and the Control Panel stay in English.
-- Want to change a word? Put your own pack in the data folder's `languages` folder and click **Reload packs**.
-- These five fit the RIP screen font. Languages with other letters (Portuguese, Danish, Greek, Russian...) would show broken characters, so they aren't offered.
+**New: Classic Doors** on the Main Menu: old-school BBS extras, all drawn in RIP. Settings are on the Control Panel's new **Doors** tab (blank = default, live).
+- **Biorhythm:** your Physical (23-day), Emotional (28) and Intellectual (33) cycles charted from your birthday, with critical days circled and a short reading for each. Step by week or pick any date, add the four extra cycles, or check **Compatibility** with someone else's birthday. Your birthday stays private and can be forgotten any time.
+- **Graffiti Wall:** the classic one-liners. Callers spray-paint a line on a brick wall, choosing from seven colors and five lettering styles. The wall shows after login (or only from the menu, your choice). You can erase lines in RIP or on the Doors tab. Settings: lines kept, longest line, lines a member may write a day, level needed, and words not allowed.
+- **My Notes:** private sticky notes, Google Keep style: notes and checklists on a cork board, with colors, pins and search. Only their owner sees them.
 
-**New: About & Privacy** on the Main Menu (and **About** on the welcome screen).
-- **Privacy Policy:** written by the board from your real settings (caller locations, audit trail, chat history, keep times, linked boards, minimum age), so it stays true when you change them. Paste your own in **Control Panel > Settings > Privacy policy** if you prefer.
-- **Board Rules, Credits, Language, Contact the Sysop.**
-- **Your Data:** members can download everything the board keeps about them, or delete their own account (confirmed with their password). Both go in the Audit trail.
-- **Signup** now names the Privacy Policy, with a button to read it, and a **Minimum age** (13 by default) in Limits & timing.
+**New game: Sea Wolf**, the 1976 periscope classic, is the 8th game in the games room. Lead the freighters, destroyers and PT boats with your torpedoes (five per load), watch out for mines, and reach 4000 points for extended time.
+
+**Also:**
+- Your Data and the Privacy Policy now cover birthdays, notes and wall lines.
+- Notes are deleted with the account.
+- The new screens are translated into Spanish, French, German and Italian.
+- Rows of buttons now shrink to fit longer translations.
+- Long menus fit in their window.

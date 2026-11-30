@@ -614,7 +614,7 @@ terminals: start a Zmodem upload; in DialComm that is Transfer > Send File, Ctrl
 
 ## 12. Games
 
-From the main menu, **Games** (**BMX Games** with the BMX pack) offers seven games played right in the terminal:
+From the main menu, **Games** (**BMX Games** with the BMX pack) offers eight games played right in the terminal:
 - **Dirt Jumper** (side-scroller): SPACE or Up jumps. Press T or Down in the air for a tabletop trick (+100).
   The track speeds up the longer you ride. You get 3 lives.
 - **Cone Blaster** (shooter): Left/Right or A/D rides, and SPACE or Up squirts water. Cones are worth 10 and
@@ -637,6 +637,12 @@ From the main menu, **Games** (**BMX Games** with the BMX pack) offers seven gam
   its foundation. Click the deck to turn a card (or turn the pile back over). D draws, U undoes, A sends
   everything it can to the foundations, N deals again. Classic scoring, plus a time bonus when you win, and the
   bouncing-cards victory lap.
+- **Sea Wolf** (periscope shooter, after Midway's 1976 arcade game): you look through a submarine periscope.
+  Freighters, destroyers and fast PT boats cross in three lanes. Left/Right or A/D aims and SPACE fires a
+  torpedo, which runs up the screen trailing bubbles, so aim ahead of the ship. You have five torpedoes, then a
+  two-second reload. Floating mines in the middle lane stop torpedoes. Points: freighter 100, destroyer 200,
+  PT boat 500, times 1 (near lane), 2 (middle) or 3 (far). The game lasts 90 seconds, and reaching 4000 points
+  adds 30 seconds once ("extended time").
 - Each game keeps a top-10 high score table, shown on the games screen. Q or Esc quits a game (Esc in
   Word Wheelie and Solitaire, where Q is a letter or a key you might want).
 
@@ -785,6 +791,58 @@ answer is kept for 30 days in `geo.json`. Addresses on your own network show as 
 sent anywhere. Locations are approximate: usually the city or the provider's nearest hub, and a VPN shows the
 VPN's location. Turn it off with **Settings > Caller locations > Off** (live).
 
+## Classic Doors
+
+**Classic Doors** on the Main Menu holds recreations of the extras every 1980s and 90s BBS had. All three are
+drawn in RIP. Boards updated from an older version get the menu and its Main Menu button automatically; the
+Content Editor can move, rename or remove them like any other item (the modules are *Biorhythm*, *Graffiti
+Wall* and *My Notes*). Their settings are on the Control Panel's **Doors** tab (blank = the default; live).
+
+### Biorhythm
+The classic biorhythm door. The first time, it asks the caller's birthday (Month / Day / Year) and keeps it
+with their account, so they don't type it again.
+- **The chart** shows the three classic cycles: Physical (23 days, red), Emotional (28, blue) and Intellectual
+  (33, green). Each is a sine wave that starts at zero on the day you're born. The chosen day is the yellow
+  column, weekends are gray, and a circle marks each *critical day*, when a cycle crosses the middle line.
+- **Below the chart:** each cycle's value today (-100% to +100%), whether it's rising or falling, and a short
+  reading ("Sharp mind: tackle hard problems."). Red text means a critical day.
+- **Buttons:** **<** and **>** step a week, **Today**, **Date** (any date), **Birthday** (change it, or *Forget it*),
+  **Extra cycles** (adds Intuitive 38, Aesthetic 43, Awareness 48 and Spiritual 53 days), **Compatibility**
+  (type someone's birthday: how far apart your cycles are, per cycle and overall), and **?** (help).
+- The help screen says plainly that biorhythms are for fun: studies found no evidence they predict anything.
+- **Settings:** days on the chart (31; 15-61), extra cycles hidden or shown from the start, Compatibility on
+  or off.
+- **Privacy:** the birthday is used only by this door, never shown to anyone, included in Your Data, and gone
+  the moment the member picks *Forget it*.
+
+### Graffiti Wall (one-liners)
+Callers leave a short line ("Marc was here!") for everyone who calls after them, spray-painted on a brick wall.
+- **After login** (right after System News) callers see the wall, if anything is on it, with **Write on the
+  wall** and **Continue**. It's also on the Classic Doors menu.
+- **Writing:** type the line, then pick a paint color (seven) and a lettering style (Marker, Script, Gothic,
+  Block or Tall) and see it on a strip of brick before painting it. Lines too wide for a fancy font are painted
+  in the plain screen font, so nothing is cut off. The writer's name is tagged at the right.
+- **< Older / Newer >** page through the wall, newest at the bottom.
+- **You and co-sysops** get **Erase a line** on the wall; the Doors tab lists every line with an **Erase**
+  button and **Clear the wall**. Lines written and erased go in the Audit trail (with the address they came
+  from).
+- **Settings:** show after login (on) or menu only, lines kept (40; the oldest are painted over), longest
+  line (60 characters), lines a member may write a day (3; staff unlimited), level needed to write (10 = New
+  User), and **Words not allowed** (comma separated; a word matches only a whole word, so blocking "ass" does
+  not block "class"; a phrase with a space matches anywhere).
+
+### My Notes
+Private sticky notes for each member, Google Keep style, pinned to a cork board.
+- **New note** (a title and text) or **New list** (a checklist, one item per line). Nine notes a page: pinned
+  ones first, then the most recently changed. Each note has its own post-it color.
+- **Click a note** to open it: **Edit**, **Color** (cycles through seven), **Pin / Unpin**, **Delete**. On a
+  list, click an item to tick it off (it's crossed out), and **Clear ticked** removes the finished ones.
+- **Search** finds notes by any word in the title or text.
+- Notes are private: only their owner sees them in the BBS. They're stored in `notes.json` in the data folder
+  (so, like everything there, you can reach them on your PC), included in Your Data, and deleted with the
+  account.
+- **Settings:** most notes per member (100) and most lines in a note (40).
+
 ## Languages
 
 Callers can use the board in **English, Spanish (Español), French (Français), German (Deutsch) or Italian
@@ -835,8 +893,9 @@ confirm you are 13 or older" (your Minimum age), with a **Privacy Policy** butto
 
 **Your Data** lets a member:
 - **Download my data:** a text file of their account, settings, calls, email (Inbox, Sent and Deleted), the
-  messages they posted and the files they uploaded, sent by Zmodem.
-- **Delete my account:** after a confirmation and their password, removes the account, their email and
+  messages they posted, the files they uploaded, their notes, their Graffiti Wall lines and their saved
+  birthday, sent by Zmodem.
+- **Delete my account:** after a confirmation and their password, removes the account, their notes, their email and
   their settings, and hangs up. Their board messages stay under their name (you can remove them). The Sysop
   account can't delete itself. Downloads and deletions both go in the Audit trail.
 
