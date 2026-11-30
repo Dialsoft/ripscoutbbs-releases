@@ -431,6 +431,14 @@ in `content.json` in the data folder.
   - **Create a new menu**, then add an item on another menu that opens it (a submenu).
   - Safety: the main menu always keeps its Sysop Admin item, and on any menu, staff can press **%** to open
     Sysop Admin.
+- **The same menu editing is on the Control Panel's Menus tab**, in your browser: pick a menu on the left, then
+  change its title, caption, background and side panel. Each button is one row: hotkey, label, icon, what it
+  opens (any module, any game or another menu) and the lowest level that sees it. Use the arrows to move a
+  button, the x to remove it, and **+ Add button** to add one. **Save menu** makes it live. **+ New menu** and
+  **Delete menu** are there too. The same safety rules apply: the panel refuses a hotkey used twice, Q on a
+  submenu (it means Back), or a main menu without a Sysop Admin button that staff can see. Icons and
+  backgrounds are still made in RIP; icons you drew show as previews in the panel.
+- In RIP, a menu with more than 12 buttons pages with **< Items** and **Items 13-24 >**.
 - **Icons**: the library. Built-in icons are vector drawings. **Draw a New Icon** opens the pixel editor:
   pick a color on the right, click squares on the big grid, and watch the actual-size and on-a-button previews.
   Save, Fill All, Clear, Rename (menus follow the new name) and Delete are there too.
