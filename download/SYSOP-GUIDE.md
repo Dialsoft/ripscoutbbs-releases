@@ -622,7 +622,7 @@ terminals: start a Zmodem upload; in DialComm that is Transfer > Send File, Ctrl
 
 ## 12. Games
 
-From the main menu, **Games** (**BMX Games** with the BMX pack) offers eight games played right in the terminal:
+From the main menu, **Games** (**BMX Games** with the BMX pack) offers nine games played right in the terminal:
 - **Dirt Jumper** (side-scroller): SPACE or Up jumps. Press T or Down in the air for a tabletop trick (+100).
   The track speeds up the longer you ride. You get 3 lives.
 - **Cone Blaster** (shooter): Left/Right or A/D rides, and SPACE or Up squirts water. Cones are worth 10 and
@@ -651,7 +651,11 @@ From the main menu, **Games** (**BMX Games** with the BMX pack) offers eight gam
   two-second reload. Floating mines in the middle lane stop torpedoes. Points: freighter 100, destroyer 200,
   PT boat 500, times 1 (near lane), 2 (middle) or 3 (far). The game lasts 90 seconds, and reaching 4000 points
   adds 30 seconds once ("extended time").
-- Each game keeps a top-10 high score table, shown on the games screen. Q or Esc quits a game (Esc in
+- **Snake** (arcade classic): steer the snake around a checkered field with the arrow keys or W A S D. Each
+  apple adds a segment and scores 10 x the level; every 5 apples is a new level and the snake speeds up. A
+  gold star shows up now and then for a few seconds (it blinks before it goes) and is worth 50 x the level.
+  Hitting the wall or your own tail ends the game. P pauses.
+- Each game keeps a top-10 high score table, shown on the games screen (five tiles a row). Q or Esc quits a game (Esc in
   Word Wheelie and Solitaire, where Q is a letter or a key you might want).
 
 ## RIP Art Gallery
