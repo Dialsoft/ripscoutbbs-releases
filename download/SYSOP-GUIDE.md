@@ -622,7 +622,7 @@ terminals: start a Zmodem upload; in DialComm that is Transfer > Send File, Ctrl
 
 ## 12. Games
 
-From the main menu, **Games** (**BMX Games** with the BMX pack) offers nine games played right in the terminal:
+From the main menu, **Games** (**BMX Games** with the BMX pack) offers ten games played right in the terminal (Ripscout Realms, game 0, is described under Classic Doors):
 - **Dirt Jumper** (side-scroller): SPACE or Up jumps. The rider pedals, pitches nose-up going up and nose-down
   coming down, and squashes with a puff of dirt on landing. Tricks in the air: **T** (or Down) Tabletop 100,
   **H** No-Hander 100, **C** Can-Can 125, **S** Superman 150, **X** 360 250, **B** Backflip 300. Each takes a
@@ -865,11 +865,11 @@ Callers leave a short line ("Marc was here!") for everyone who calls after them,
   User), and **Words not allowed** (comma separated; a word matches only a whole word, so blocking "ass" does
   not block "class"; a phrase with a space matches anywhere).
 
-### Ripscout Realms (preview, staff only)
+### Ripscout Realms
 A multiplayer action adventure in RIP, in the spirit of the 1986 Legend of Zelda (a world of screens,
 real-time sword fights, hearts and secrets), shared live by everyone on the board, with an original world.
-It's on the Classic Doors menu for staff (level 90+) only while it grows. To open it to everyone, clear the
-item's level in the Content Editor or on the Control Panel's Menus tab.
+It's open to everyone: game **0** in the games room, and **Ripscout Realms** on the Classic Doors menu. To hide
+it from some callers, set the menu item's level in the Content Editor or on the Control Panel's Menus tab.
 - **Your hero:** pick a tunic color the first time. You start in Ripscout Town with three hearts and no
   sword. Heroes are saved in `realm.json` (hearts, coins, sword, where you are).
 - **The world:** nine screens (3 x 3) with the town in the middle. Arrows or W A S D walk; walking off an

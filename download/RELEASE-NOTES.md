@@ -1,5 +1,5 @@
-**RipScout BBS 2.22.0: Smooth controls**
+**RipScout BBS 2.22.1: Ripscout Realms for everyone**
 
-- **Smooth movement in DialComm:** the games now move smoothly for exactly as long as you hold an arrow key. There's no keyboard auto-repeat pause and stutter. This covers Sea Wolf, Cone Blaster, Spoke Breaker, Turbo Lap, Block Drop and walking in Ripscout Realms.
-- **Block Drop:** holding left or right slides the piece after a short pause, like the arcade. Holding down drops it faster.
-- **DialComm version:** this needs DialComm 1.9.21 or later. Other terminals keep working with ordinary key presses.
+- **In the games room:** Ripscout Realms is now game **0**, the tenth tile.
+- **Open to all callers:** it's on the Classic Doors menu for everyone, not just staff. If the item was missing from that menu, the update adds it.
+- Also includes the smooth held-key controls from 2.22.0. They need DialComm 1.9.21 or later.
