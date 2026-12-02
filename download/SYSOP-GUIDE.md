@@ -881,11 +881,20 @@ it from some callers, set the menu item's level in the Content Editor or on the 
   skeletons and an ogre) wander or hunt you down; touching one costs hearts and knocks you back, then you
   flash for a moment and can't be hurt. Beaten monsters drop coins, blue gems (5 coins) and hearts for whoever
   grabs them first, and come back after 30 seconds.
+- **Monsters that shoot:** **Fire Drakes** (red, on Ogre Ridge and at Skull Cave Mouth) glow for a moment,
+  then breathe a fireball straight down their row or column (2 hearts). **Skeleton Archers** (Darkwood,
+  Old Road) shoot an arrow when you line up with them and nothing is in the way. **Spitters** (plants in
+  Misty Hills, Silver Lake and Bramble Meadow) never move but spit seeds in all four directions. Step out of
+  the line, or swing your sword: a swing knocks fireballs, arrows and seeds out of the air, both on the
+  square you face and one square further out. A shot that hits you knocks you back the way it was flying.
+- **Hints everywhere:** the yellow line at the top of the screen always tells you what to do next (get the
+  sword, what the monster on this screen does, where to heal). **Old Wendel the Guide** stands on the town
+  plaza: walk into him for a tip that fits where you are in the game. **H** shows a full help screen.
 - **The shop** (door S) sells a Potion (fills your hearts, 10 coins) and Heart Containers (+1 heart, 60
   coins, up to 8 hearts). **The Inn** (door I) fills your hearts for 3 coins.
 - **Out of hearts:** you wake up at the Inn with half your coins.
 - **Skull Cave** (Skull Cave Mouth, south-east) is sealed for now: the first dungeon comes next.
-- **T** talks to everyone in the realm (the log at the bottom). **Q** saves and quits. Your hero is also
+- **T** talks to everyone in the realm (the log at the bottom). **H** shows help. **Q** saves and quits. Your hero is also
   saved every 30 seconds.
 - The Realms screens are in English only for now.
 
