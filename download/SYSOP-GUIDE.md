@@ -662,6 +662,10 @@ From the main menu, **Games** (**BMX Games** with the BMX pack) offers nine game
   apple adds a segment and scores 10 x the level; every 5 apples is a new level and the snake speeds up. A
   gold star shows up now and then for a few seconds (it blinks before it goes) and is worth 50 x the level.
   Hitting the wall or your own tail ends the game. P pauses.
+- **Smooth controls in DialComm:** DialComm 1.9.21 and later tell the board when an arrow key or Space goes
+  down and comes back up, so the paddle, the ship, the periscope, falling blocks, the car and your hero in
+  Realms move smoothly for exactly as long as you hold a key, without the keyboard's auto-repeat pause and
+  stutter. Other terminals still work, using ordinary key presses.
 - Each game keeps a top-10 high score table, shown on the games screen (five tiles a row). Q or Esc quits a game (Esc in
   Word Wheelie and Solitaire, where Q is a letter or a key you might want).
 
@@ -817,7 +821,7 @@ disk. After a caller logs in she types "Welcome back, (name)!" into a speech bub
 seconds; any key skips it. When a caller logs off she waves goodbye with the board's goodbye text.
 - **How she's animated:** the first frame is drawn in full as colored bars (about 10 KB). Each later frame
   only redraws the small rectangle that changed (the waving arm, the blink, the open mouth), and the stars
-  twinkle by switching two palette colors, so it stays smooth even over a modem.
+  twinkle by switching two palette colors, so it stays smooth.
 - **Settings:** Control Panel > Settings > Scout the mascot: at login and goodbye, only at login, only at
   goodbye, or off. Live.
 

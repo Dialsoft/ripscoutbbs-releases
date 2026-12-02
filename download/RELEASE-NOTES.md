@@ -1,7 +1,5 @@
-**RipScout BBS 2.21.1: Meet Scout**
+**RipScout BBS 2.22.0: Smooth controls**
 
-**New: Scout, the board's own pixel-art mascot**, animated in RIP.
-- **At login:** she types "Welcome back, (your name)!" into a speech bubble and waves while the stars twinkle. It takes about four seconds, and any key skips it.
-- **At logoff:** she waves goodbye.
-- **Animated the RIP way:** after the first frame, only the part that changes (her arm, her eyes) is redrawn. That keeps it smooth even over a modem.
-- **Settings:** Control Panel > Settings > Scout the mascot. Show her at login and goodbye, only one of them, or turn her off.
+- **Smooth movement in DialComm:** the games now move smoothly for exactly as long as you hold an arrow key. There's no keyboard auto-repeat pause and stutter. This covers Sea Wolf, Cone Blaster, Spoke Breaker, Turbo Lap, Block Drop and walking in Ripscout Realms.
+- **Block Drop:** holding left or right slides the piece after a short pause, like the arcade. Holding down drops it faster.
+- **DialComm version:** this needs DialComm 1.9.21 or later. Other terminals keep working with ordinary key presses.
