@@ -1,10 +1,19 @@
-**RipScout BBS 2.19.0: Snake**
+**RipScout BBS 2.19.1: Dirt Jumper gets moves**
 
-**New game: Snake.** The arcade classic is now game #9 in the games room, drawn live in RIP.
-- Steer with the arrow keys or W A S D.
-- Each apple makes the snake longer and scores 10 points times the level. Every 5 apples is a new level, and the snake speeds up.
-- A gold star appears now and then for a few seconds and is worth 50 times the level. It blinks before it goes.
-- Hit the wall or your own tail and it's over. P pauses, Q quits.
-- High scores are kept like the other games.
+**A new animated rider in Dirt Jumper:**
+- **Riding:** the rider pedals, the wheels spin, and the rider is drawn bigger than before.
+- **Jumping:** the bike pitches nose-up going up and nose-down coming down. Landings squash the rider and kick up dirt.
+- **Six tricks in the air**, each one animated:
 
-**Games room:** now five tiles a row, with room for ten games. Game names are easier to read, and the short descriptions are translated.
+| Key | Trick | Points |
+|---|---|---|
+| T (or Down) | Tabletop | 100 |
+| H | No-Hander | 100 |
+| C | Can-Can | 125 |
+| S | Superman | 150 |
+| X | 360 | 250 |
+| B | Backflip | 300 |
+
+- **Combos:** finish one trick and start another before you land. Each extra trick adds 50%.
+- **Bails:** land in the middle of a trick and you bail.
+- **Wipeouts:** the bike tumbles away, the rider flies over the bars, and he lies there seeing stars.

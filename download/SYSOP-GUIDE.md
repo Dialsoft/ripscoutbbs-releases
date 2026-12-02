@@ -623,7 +623,11 @@ terminals: start a Zmodem upload; in DialComm that is Transfer > Send File, Ctrl
 ## 12. Games
 
 From the main menu, **Games** (**BMX Games** with the BMX pack) offers nine games played right in the terminal:
-- **Dirt Jumper** (side-scroller): SPACE or Up jumps. Press T or Down in the air for a tabletop trick (+100).
+- **Dirt Jumper** (side-scroller): SPACE or Up jumps. The rider pedals, pitches nose-up going up and nose-down
+  coming down, and squashes with a puff of dirt on landing. Tricks in the air: **T** (or Down) Tabletop 100,
+  **H** No-Hander 100, **C** Can-Can 125, **S** Superman 150, **X** 360 250, **B** Backflip 300. Each takes a
+  moment; finish one and start another for a combo (+50% per extra trick). Land in the middle of a trick and
+  you bail. Hitting an obstacle or bailing is a wipeout: the bike tumbles and the rider flies over the bars.
   The track speeds up the longer you ride. You get 3 lives.
 - **Cone Blaster** (shooter): Left/Right or A/D rides, and SPACE or Up squirts water. Cones are worth 10 and
   tires 25. Getting hit costs a life.
