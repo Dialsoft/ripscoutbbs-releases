@@ -250,6 +250,7 @@ disk and library limits.
 | Keep board messages / Most messages per board | forever / no limit | Old messages (or the oldest over the limit) are removed |
 | Chat lines per 10 seconds | 8 | Flood control in Teleconference |
 | New accounts per address a day | 3 | Your own network is exempt; refusals go in the Audit trail |
+| Minimum age | 13 | Shown at signup and in the Privacy Policy (13-99) |
 
 Every upload is checked **before any of it is sent**: the file's size (which Zmodem announces first) must fit
 the largest-file setting (Board Settings > Max upload), the member's daily and total quotas, the library
@@ -430,6 +431,14 @@ in `content.json` in the data folder.
   - **Create a new menu**, then add an item on another menu that opens it (a submenu).
   - Safety: the main menu always keeps its Sysop Admin item, and on any menu, staff can press **%** to open
     Sysop Admin.
+- **The same menu editing is on the Control Panel's Menus tab**, in your browser: pick a menu on the left, then
+  change its title, caption, background and side panel. Each button is one row: hotkey, label, icon, what it
+  opens (any module, any game or another menu) and the lowest level that sees it. Use the arrows to move a
+  button, the x to remove it, and **+ Add button** to add one. **Save menu** makes it live. **+ New menu** and
+  **Delete menu** are there too. The same safety rules apply: the panel refuses a hotkey used twice, Q on a
+  submenu (it means Back), or a main menu without a Sysop Admin button that staff can see. Icons and
+  backgrounds are still made in RIP; icons you drew show as previews in the panel.
+- In RIP, a menu with more than 12 buttons pages with **< Items** and **Items 13-24 >**.
 - **Icons**: the library. Built-in icons are vector drawings. **Draw a New Icon** opens the pixel editor:
   pick a color on the right, click squares on the big grid, and watch the actual-size and on-a-button previews.
   Save, Fill All, Clear, Rename (menus follow the new name) and Delete are there too.
@@ -613,9 +622,16 @@ terminals: start a Zmodem upload; in DialComm that is Transfer > Send File, Ctrl
 
 ## 12. Games
 
-From the main menu, **Games** (**BMX Games** with the BMX pack) offers seven games played right in the terminal:
-- **Dirt Jumper** (side-scroller): SPACE or Up jumps. Press T or Down in the air for a tabletop trick (+100).
-  The track speeds up the longer you ride. You get 3 lives.
+From the main menu, **Games** (**BMX Games** with the BMX pack) offers ten games played right in the terminal (Ripscout Realms, game 0, is described under Classic Doors):
+- **Dirt Jumper** (side-scroller): SPACE or Up jumps. The rider pedals, pitches nose-up going up and nose-down
+  coming down, and squashes with a puff of dirt on landing. Tricks in the air: **T** (or Down) Tabletop 100,
+  **H** No-Hander 100, **C** Can-Can 125, **S** Superman 150, **X** 360 250, **B** Backflip 300. Each takes a
+  moment; finish one and start another for a combo (+50% per extra trick). Land in the middle of a trick and
+  you bail. Hitting an obstacle or bailing is a wipeout: the bike tumbles and the rider flies over the bars.
+  The track changes as you go: rocks, cones, hay bales, **pits** to jump (land in one and you drop out of
+  sight, like Pitfall or Moon Patrol), and **uphill climbs** where the whole track tilts and boulders come
+  bouncing and rolling down at you (like Jungle King). Small boulders bounce high, big ones roll low. Each
+  pit or boulder you clear scores 50. The track speeds up the longer you ride. You get 3 lives.
 - **Cone Blaster** (shooter): Left/Right or A/D rides, and SPACE or Up squirts water. Cones are worth 10 and
   tires 25. Getting hit costs a life.
 - **Spoke Breaker** (brick breaker): Left/Right or A/D moves the handlebars, and SPACE launches the wheel. Where
@@ -636,7 +652,21 @@ From the main menu, **Games** (**BMX Games** with the BMX pack) offers seven gam
   its foundation. Click the deck to turn a card (or turn the pile back over). D draws, U undoes, A sends
   everything it can to the foundations, N deals again. Classic scoring, plus a time bonus when you win, and the
   bouncing-cards victory lap.
-- Each game keeps a top-10 high score table, shown on the games screen. Q or Esc quits a game (Esc in
+- **Sea Wolf** (periscope shooter, after Midway's 1976 arcade game): you look through a submarine periscope.
+  Freighters, destroyers and fast PT boats cross in three lanes. Left/Right or A/D aims and SPACE fires a
+  torpedo, which runs up the screen trailing bubbles, so aim ahead of the ship. You have five torpedoes, then a
+  two-second reload. Floating mines in the middle lane stop torpedoes. Points: freighter 100, destroyer 200,
+  PT boat 500, times 1 (near lane), 2 (middle) or 3 (far). The game lasts 90 seconds, and reaching 4000 points
+  adds 30 seconds once ("extended time").
+- **Snake** (arcade classic): steer the snake around a checkered field with the arrow keys or W A S D. Each
+  apple adds a segment and scores 10 x the level; every 5 apples is a new level and the snake speeds up. A
+  gold star shows up now and then for a few seconds (it blinks before it goes) and is worth 50 x the level.
+  Hitting the wall or your own tail ends the game. P pauses.
+- **Smooth controls in DialComm:** DialComm 1.9.21 and later tell the board when an arrow key or Space goes
+  down and comes back up, so the paddle, the ship, the periscope, falling blocks, the car and your hero in
+  Realms move smoothly for exactly as long as you hold a key, without the keyboard's auto-repeat pause and
+  stutter. Other terminals still work, using ordinary key presses.
+- Each game keeps a top-10 high score table, shown on the games screen (five tiles a row). Q or Esc quits a game (Esc in
   Word Wheelie and Solitaire, where Q is a letter or a key you might want).
 
 ## RIP Art Gallery
@@ -783,6 +813,158 @@ Each new address is sent once to a free IP-location service (ip-api.com, or ipwh
 answer is kept for 30 days in `geo.json`. Addresses on your own network show as *Local network* and are never
 sent anywhere. Locations are approximate: usually the city or the provider's nearest hub, and a VPN shows the
 VPN's location. Turn it off with **Settings > Caller locations > Off** (live).
+
+## Scout the mascot
+
+**Scout** is the board's own pixel-art mascot: a girl with an auburn ponytail, a green sailor top and a floppy
+disk. After a caller logs in she types "Welcome back, (name)!" into a speech bubble and waves, about four
+seconds; any key skips it. When a caller logs off she waves goodbye with the board's goodbye text.
+- **How she's animated:** the first frame is drawn in full as colored bars (about 10 KB). Each later frame
+  only redraws the small rectangle that changed (the waving arm, the blink, the open mouth), and the stars
+  twinkle by switching two palette colors, so it stays smooth.
+- **Settings:** Control Panel > Settings > Scout the mascot: at login and goodbye, only at login, only at
+  goodbye, or off. Live.
+
+## Classic Doors
+
+**Classic Doors** on the Main Menu holds recreations of the extras every 1980s and 90s BBS had. All three are
+drawn in RIP. Boards updated from an older version get the menu and its Main Menu button automatically; the
+Content Editor can move, rename or remove them like any other item (the modules are *Biorhythm*, *Graffiti
+Wall* and *My Notes*). Their settings are on the Control Panel's **Doors** tab (blank = the default; live).
+
+### Biorhythm
+The classic biorhythm door. The first time, it asks the caller's birthday (Month / Day / Year) and keeps it
+with their account, so they don't type it again.
+- **The chart** shows the three classic cycles: Physical (23 days, red), Emotional (28, blue) and Intellectual
+  (33, green). Each is a sine wave that starts at zero on the day you're born. The chosen day is the yellow
+  column, weekends are gray, and a circle marks each *critical day*, when a cycle crosses the middle line.
+- **Below the chart:** each cycle's value today (-100% to +100%), whether it's rising or falling, and a short
+  reading ("Sharp mind: tackle hard problems."). Red text means a critical day.
+- **Buttons:** **<** and **>** step a week, **Today**, **Date** (any date), **Birthday** (change it, or *Forget it*),
+  **Extra cycles** (adds Intuitive 38, Aesthetic 43, Awareness 48 and Spiritual 53 days), **Compatibility**
+  (type someone's birthday: how far apart your cycles are, per cycle and overall), and **?** (help).
+- The help screen says plainly that biorhythms are for fun: studies found no evidence they predict anything.
+- **Settings:** days on the chart (31; 15-61), extra cycles hidden or shown from the start, Compatibility on
+  or off.
+- **Privacy:** the birthday is used only by this door, never shown to anyone, included in Your Data, and gone
+  the moment the member picks *Forget it*.
+
+### Graffiti Wall (one-liners)
+Callers leave a short line ("Marc was here!") for everyone who calls after them, spray-painted on a brick wall.
+- **After login** (right after System News) callers see the wall, if anything is on it, with **Write on the
+  wall** and **Continue**. It's also on the Classic Doors menu.
+- **Writing:** type the line, then pick a paint color (seven) and a lettering style (Marker, Script, Gothic,
+  Block or Tall) and see it on a strip of brick before painting it. Lines too wide for a fancy font are painted
+  in the plain screen font, so nothing is cut off. The writer's name is tagged at the right.
+- **< Older / Newer >** page through the wall, newest at the bottom.
+- **You and co-sysops** get **Erase a line** on the wall; the Doors tab lists every line with an **Erase**
+  button and **Clear the wall**. Lines written and erased go in the Audit trail (with the address they came
+  from).
+- **Settings:** show after login (on) or menu only, lines kept (40; the oldest are painted over), longest
+  line (60 characters), lines a member may write a day (3; staff unlimited), level needed to write (10 = New
+  User), and **Words not allowed** (comma separated; a word matches only a whole word, so blocking "ass" does
+  not block "class"; a phrase with a space matches anywhere).
+
+### Ripscout Realms
+A multiplayer action adventure in RIP, in the spirit of the 1986 Legend of Zelda (a world of screens,
+real-time sword fights, hearts and secrets), shared live by everyone on the board, with an original world.
+It's open to everyone: game **0** in the games room, and **Ripscout Realms** on the Classic Doors menu. To hide
+it from some callers, set the menu item's level in the Content Editor or on the Control Panel's Menus tab.
+- **Your hero:** pick a tunic color the first time. You start in Ripscout Town with three hearts and no
+  sword. Heroes are saved in `realm.json` (hearts, coins, sword, where you are).
+- **The world:** nine screens (3 x 3) with the town in the middle. Arrows or W A S D walk; walking off an
+  edge goes to the next screen. Everyone in the realm sees everyone else live. The panel on the right shows
+  your hearts, coins and sword, who's on your screen, and a world map with dots for other heroes.
+- **The hermit's cave** (the dark hole by the town's south-east corner) is where an old hermit gives new
+  heroes a sword.
+- **Fighting is real time:** SPACE swings your sword at the square you face. Monsters (slimes, bats, wolves,
+  skeletons and an ogre) wander or hunt you down; touching one costs hearts and knocks you back, then you
+  flash for a moment and can't be hurt. Beaten monsters drop coins, blue gems (5 coins) and hearts for whoever
+  grabs them first, and come back after 30 seconds.
+- **Monsters that shoot:** **Fire Drakes** (red, on Ogre Ridge and at Skull Cave Mouth) glow for a moment,
+  then breathe a fireball straight down their row or column (2 hearts). **Skeleton Archers** (Darkwood,
+  Old Road) shoot an arrow when you line up with them and nothing is in the way. **Spitters** (plants in
+  Misty Hills, Silver Lake and Bramble Meadow) never move but spit seeds in all four directions. Step out of
+  the line, or swing your sword: a swing knocks fireballs, arrows and seeds out of the air, both on the
+  square you face and one square further out. A shot that hits you knocks you back the way it was flying.
+- **Hints everywhere:** the yellow line at the top of the screen always tells you what to do next (get the
+  sword, what the monster on this screen does, where to heal). **Old Wendel the Guide** stands on the town
+  plaza: walk into him for a tip that fits where you are in the game. **H** shows a full help screen.
+- **The shop** (door S) sells a Potion (fills your hearts, 10 coins) and Heart Containers (+1 heart, 60
+  coins, up to 8 hearts). **The Inn** (door I) fills your hearts for 3 coins.
+- **Out of hearts:** you wake up at the Inn with half your coins.
+- **Skull Cave** (Skull Cave Mouth, south-east) is sealed for now: the first dungeon comes next.
+- **T** talks to everyone in the realm (the log at the bottom). **H** shows help. **Q** saves and quits. Your hero is also
+  saved every 30 seconds.
+- The Realms screens are in English only for now.
+
+### My Notes
+Private sticky notes for each member, Google Keep style, pinned to a cork board.
+- **New note** (a title and text) or **New list** (a checklist, one item per line). Nine notes a page: pinned
+  ones first, then the most recently changed. Each note has its own post-it color.
+- **Click a note** to open it: **Edit**, **Color** (cycles through seven), **Pin / Unpin**, **Delete**. On a
+  list, click an item to tick it off (it's crossed out), and **Clear ticked** removes the finished ones.
+- **Search** finds notes by any word in the title or text.
+- Notes are private: only their owner sees them in the BBS. They're stored in `notes.json` in the data folder
+  (so, like everything there, you can reach them on your PC), included in Your Data, and deleted with the
+  account.
+- **Settings:** most notes per member (100) and most lines in a note (40).
+
+## Languages
+
+Callers can use the board in **English, Spanish (Español), French (Français), German (Deutsch) or Italian
+(Italiano)**. These five were picked because the board's screen font (the PC character set) has every letter
+they need; languages with other letters (Portuguese ã/õ, Danish/Norwegian ø, Greek, Russian, Asian languages)
+would show broken characters on a RIP terminal, so they aren't offered.
+
+- **Callers choose** in **Your Settings > Language**, or in **About > Language** (also before logging in, from
+  the welcome screen). The choice is saved with their account and used on every call. A guest's choice is kept
+  when they sign up.
+- **The board's language** (Control Panel > Settings > Board language) is what guests and members who never
+  picked one see. Live.
+- **What is translated:** menus, buttons, titles, help lines, dialogs, notices, the Privacy Policy, the
+  built-in Texts, chat's STS help and the signup wizard. **Not translated:** what people write (messages,
+  email, chat), your own content (menu labels you typed in the Content Editor, News and Rules), the Sysop Admin
+  screens and the Control Panel (those stay in English for you).
+- **Your own changes:** copy a pack from the `lang` folder of the source (or write one) into
+  `languages\` in the data folder, for example `languages\es.json`, and click **Reload packs**. A file there
+  adds to or replaces lines of the built-in pack of the same code, or adds a new language. Each pack is
+  `{"code":"es","name":"Spanish","native":"Español","strings":{"English text":"translation"}}`. Accented
+  letters are turned into the PC character set automatically; stroke-font titles show them without accents.
+- Translations were written for this release and are good, not perfect. A few lines built from pieces (for
+  example some upload refusal reasons) and dates stay in English.
+
+## About & Privacy
+
+**About & Privacy** is on the Main Menu (and **About** on the welcome screen, so anyone can read it before
+signing up). It shows the board's name, sysop, location, totals and version, and these buttons:
+
+| Button | What it does |
+|---|---|
+| Privacy Policy | What the board keeps, why, for how long, and who sees it |
+| Board Rules | Your Rules text (Sysop Admin > News & Rules) |
+| Credits | RipScout, RIPscrip, the art and music credits |
+| Language | Pick a language |
+| Contact the Sysop | Members write you an email; guests are told to sign up first |
+| Your Data | Members only: download or delete their account |
+
+**The Privacy Policy writes itself from your settings**: whether caller locations are looked up and with which
+service, how many audit entries are kept, chat history, linked boards/echomail/Usenet, every keep time
+(Inbox, Sent, Deleted, board messages) and the minimum age. Change a setting and the policy changes with it, in
+every language. To use your own wording instead, paste it into **Control Panel > Settings > Privacy policy**
+(blank = automatic; your text is not translated). It is a sensible starting point for a hobby board, not
+legal advice.
+
+**Signing up** now says "By creating an account you agree to the board rules and the Privacy Policy, and
+confirm you are 13 or older" (your Minimum age), with a **Privacy Policy** button right there.
+
+**Your Data** lets a member:
+- **Download my data:** a text file of their account, settings, calls, email (Inbox, Sent and Deleted), the
+  messages they posted, the files they uploaded, their notes, their Graffiti Wall lines and their saved
+  birthday, sent by Zmodem.
+- **Delete my account:** after a confirmation and their password, removes the account, their notes, their email and
+  their settings, and hangs up. Their board messages stay under their name (you can remove them). The Sysop
+  account can't delete itself. Downloads and deletions both go in the Audit trail.
 
 ## Finger
 
