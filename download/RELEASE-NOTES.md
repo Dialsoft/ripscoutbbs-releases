@@ -1,16 +1,7 @@
-**RipScout BBS 2.21.0: Ripscout Realms goes real-time, and Dirt Jumper gets hills and pits**
+**RipScout BBS 2.21.1: Meet Scout**
 
-**Ripscout Realms (staff preview), now a Zelda-style action adventure:**
-- **The hermit's sword:** new heroes pick a tunic color and start in town with three hearts and no sword. An old hermit in a cave by the town gives you one.
-- **Real-time fights:** SPACE swings your sword at whatever you're facing. Monsters wander or hunt you down. Touching one costs hearts and knocks you back.
-- **Loot:** beaten monsters drop coins, blue gems worth 5, and hearts for whoever grabs them first.
-- **The shop** sells Potions and Heart Containers (up to 8 hearts). The Inn fills your hearts.
-- **Out of hearts?** You wake up at the Inn with half your coins.
-- **Shared world:** everyone sees each other live and can fight side by side.
-- **Saving:** your hero is saved every 30 seconds and when you quit.
-- **Coming next:** Skull Cave, the first dungeon.
-
-**Dirt Jumper:**
-- **Uphill climbs:** the whole track tilts and boulders come bouncing and rolling down at you. Small ones bounce high, big ones roll low.
-- **Pits** to jump. Land in one and you drop out of sight.
-- **Scoring:** each pit or boulder you clear is worth 50.
+**New: Scout, the board's own pixel-art mascot**, animated in RIP.
+- **At login:** she types "Welcome back, (your name)!" into a speech bubble and waves while the stars twinkle. It takes about four seconds, and any key skips it.
+- **At logoff:** she waves goodbye.
+- **Animated the RIP way:** after the first frame, only the part that changes (her arm, her eyes) is redrawn. That keeps it smooth even over a modem.
+- **Settings:** Control Panel > Settings > Scout the mascot. Show her at login and goodbye, only one of them, or turn her off.

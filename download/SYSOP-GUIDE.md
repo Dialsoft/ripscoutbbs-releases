@@ -810,6 +810,17 @@ answer is kept for 30 days in `geo.json`. Addresses on your own network show as 
 sent anywhere. Locations are approximate: usually the city or the provider's nearest hub, and a VPN shows the
 VPN's location. Turn it off with **Settings > Caller locations > Off** (live).
 
+## Scout the mascot
+
+**Scout** is the board's own pixel-art mascot: a girl with an auburn ponytail, a green sailor top and a floppy
+disk. After a caller logs in she types "Welcome back, (name)!" into a speech bubble and waves, about four
+seconds; any key skips it. When a caller logs off she waves goodbye with the board's goodbye text.
+- **How she's animated:** the first frame is drawn in full as colored bars (about 10 KB). Each later frame
+  only redraws the small rectangle that changed (the waving arm, the blink, the open mouth), and the stars
+  twinkle by switching two palette colors, so it stays smooth even over a modem.
+- **Settings:** Control Panel > Settings > Scout the mascot: at login and goodbye, only at login, only at
+  goodbye, or off. Live.
+
 ## Classic Doors
 
 **Classic Doors** on the Main Menu holds recreations of the extras every 1980s and 90s BBS had. All three are
