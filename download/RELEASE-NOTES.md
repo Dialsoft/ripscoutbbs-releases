@@ -1,9 +1,16 @@
-**RipScout BBS 2.20.0: Ripscout Realms (preview)**
+**RipScout BBS 2.21.0: Ripscout Realms goes real-time, and Dirt Jumper gets hills and pits**
 
-**New: Ripscout Realms**, a first look at a multiplayer role-playing game drawn in RIP. It's on the Classic Doors menu for staff only. To open it to everyone, clear the item's level in the menu editor.
-- **Your hero:** pick a Warrior, Mage or Rogue. Your character is saved between calls.
-- **A shared world:** nine screens of countryside around Ripscout Town. Everyone in the realm sees everyone else walk around live. **T** talks to the whole realm.
-- **Battles:** slimes, bats, wolves, skeletons and an ogre roam outside town. Walk into one for a turn-based battle: Attack, Magic (Heal, or Fireball for a Mage) or Run.
-- **Getting stronger:** win experience and gold and level up. Rest at the Inn to heal.
+**Ripscout Realms (staff preview), now a Zelda-style action adventure:**
+- **The hermit's sword:** new heroes pick a tunic color and start in town with three hearts and no sword. An old hermit in a cave by the town gives you one.
+- **Real-time fights:** SPACE swings your sword at whatever you're facing. Monsters wander or hunt you down. Touching one costs hearts and knocks you back.
+- **Loot:** beaten monsters drop coins, blue gems worth 5, and hearts for whoever grabs them first.
+- **The shop** sells Potions and Heart Containers (up to 8 hearts). The Inn fills your hearts.
+- **Out of hearts?** You wake up at the Inn with half your coins.
+- **Shared world:** everyone sees each other live and can fight side by side.
+- **Saving:** your hero is saved every 30 seconds and when you quit.
+- **Coming next:** Skull Cave, the first dungeon.
 
-Also included: the Dirt Jumper tricks and wipeouts from 2.19.1.
+**Dirt Jumper:**
+- **Uphill climbs:** the whole track tilts and boulders come bouncing and rolling down at you. Small ones bounce high, big ones roll low.
+- **Pits** to jump. Land in one and you drop out of sight.
+- **Scoring:** each pit or boulder you clear is worth 50.

@@ -628,7 +628,10 @@ From the main menu, **Games** (**BMX Games** with the BMX pack) offers nine game
   **H** No-Hander 100, **C** Can-Can 125, **S** Superman 150, **X** 360 250, **B** Backflip 300. Each takes a
   moment; finish one and start another for a combo (+50% per extra trick). Land in the middle of a trick and
   you bail. Hitting an obstacle or bailing is a wipeout: the bike tumbles and the rider flies over the bars.
-  The track speeds up the longer you ride. You get 3 lives.
+  The track changes as you go: rocks, cones, hay bales, **pits** to jump (land in one and you drop out of
+  sight, like Pitfall or Moon Patrol), and **uphill climbs** where the whole track tilts and boulders come
+  bouncing and rolling down at you (like Jungle King). Small boulders bounce high, big ones roll low. Each
+  pit or boulder you clear scores 50. The track speeds up the longer you ride. You get 3 lives.
 - **Cone Blaster** (shooter): Left/Right or A/D rides, and SPACE or Up squirts water. Cones are worth 10 and
   tires 25. Getting hit costs a life.
 - **Spoke Breaker** (brick breaker): Left/Right or A/D moves the handlebars, and SPACE launches the wheel. Where
@@ -848,19 +851,28 @@ Callers leave a short line ("Marc was here!") for everyone who calls after them,
   not block "class"; a phrase with a space matches anywhere).
 
 ### Ripscout Realms (preview, staff only)
-A proof of concept for a multiplayer role-playing game in RIP, in the spirit of Legend of the Red Dragon and
-MajorMUD, but drawn and shared live. It's on the Classic Doors menu for staff (level 90+) only. To open it to
-everyone, clear the item's level in the Content Editor or on the Control Panel's Menus tab.
-- **Your hero:** pick Warrior, Mage or Rogue the first time. The character (level, gold, position) is saved in
-  `realm.json`.
-- **The world:** nine screens (3 x 3) of tiles, with the town in the middle. Arrows or W A S D walk; walking
-  off an edge goes to the next screen. Everyone in the realm sees everyone else walk around live. The panel
-  on the right shows your stats, who's on your screen and a world map with dots for other players.
-- **Monsters** roam outside town. Walk into one to fight: Attack, Magic (Heal, or Fireball for a Mage) or Run.
-  Wins give experience and gold; every 20 x level experience is a new level. If you lose, you wake up at the
-  Inn with half your gold.
-- **The Inn** (the door marked I in town) heals you for gold. The shop and Skull Cave say "coming soon".
-- **T** talks to everyone in the realm (the log at the bottom). **Q** saves and quits.
+A multiplayer action adventure in RIP, in the spirit of the 1986 Legend of Zelda (a world of screens,
+real-time sword fights, hearts and secrets), shared live by everyone on the board, with an original world.
+It's on the Classic Doors menu for staff (level 90+) only while it grows. To open it to everyone, clear the
+item's level in the Content Editor or on the Control Panel's Menus tab.
+- **Your hero:** pick a tunic color the first time. You start in Ripscout Town with three hearts and no
+  sword. Heroes are saved in `realm.json` (hearts, coins, sword, where you are).
+- **The world:** nine screens (3 x 3) with the town in the middle. Arrows or W A S D walk; walking off an
+  edge goes to the next screen. Everyone in the realm sees everyone else live. The panel on the right shows
+  your hearts, coins and sword, who's on your screen, and a world map with dots for other heroes.
+- **The hermit's cave** (the dark hole by the town's south-east corner) is where an old hermit gives new
+  heroes a sword.
+- **Fighting is real time:** SPACE swings your sword at the square you face. Monsters (slimes, bats, wolves,
+  skeletons and an ogre) wander or hunt you down; touching one costs hearts and knocks you back, then you
+  flash for a moment and can't be hurt. Beaten monsters drop coins, blue gems (5 coins) and hearts for whoever
+  grabs them first, and come back after 30 seconds.
+- **The shop** (door S) sells a Potion (fills your hearts, 10 coins) and Heart Containers (+1 heart, 60
+  coins, up to 8 hearts). **The Inn** (door I) fills your hearts for 3 coins.
+- **Out of hearts:** you wake up at the Inn with half your coins.
+- **Skull Cave** (Skull Cave Mouth, south-east) is sealed for now: the first dungeon comes next.
+- **T** talks to everyone in the realm (the log at the bottom). **Q** saves and quits. Your hero is also
+  saved every 30 seconds.
+- The Realms screens are in English only for now.
 
 ### My Notes
 Private sticky notes for each member, Google Keep style, pinned to a cork board.
