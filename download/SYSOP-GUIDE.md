@@ -847,6 +847,21 @@ Callers leave a short line ("Marc was here!") for everyone who calls after them,
   User), and **Words not allowed** (comma separated; a word matches only a whole word, so blocking "ass" does
   not block "class"; a phrase with a space matches anywhere).
 
+### Ripscout Realms (preview, staff only)
+A proof of concept for a multiplayer role-playing game in RIP, in the spirit of Legend of the Red Dragon and
+MajorMUD, but drawn and shared live. It's on the Classic Doors menu for staff (level 90+) only. To open it to
+everyone, clear the item's level in the Content Editor or on the Control Panel's Menus tab.
+- **Your hero:** pick Warrior, Mage or Rogue the first time. The character (level, gold, position) is saved in
+  `realm.json`.
+- **The world:** nine screens (3 x 3) of tiles, with the town in the middle. Arrows or W A S D walk; walking
+  off an edge goes to the next screen. Everyone in the realm sees everyone else walk around live. The panel
+  on the right shows your stats, who's on your screen and a world map with dots for other players.
+- **Monsters** roam outside town. Walk into one to fight: Attack, Magic (Heal, or Fireball for a Mage) or Run.
+  Wins give experience and gold; every 20 x level experience is a new level. If you lose, you wake up at the
+  Inn with half your gold.
+- **The Inn** (the door marked I in town) heals you for gold. The shop and Skull Cave say "coming soon".
+- **T** talks to everyone in the realm (the log at the bottom). **Q** saves and quits.
+
 ### My Notes
 Private sticky notes for each member, Google Keep style, pinned to a cork board.
 - **New note** (a title and text) or **New list** (a checklist, one item per line). Nine notes a page: pinned

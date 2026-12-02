@@ -1,19 +1,9 @@
-**RipScout BBS 2.19.1: Dirt Jumper gets moves**
+**RipScout BBS 2.20.0: Ripscout Realms (preview)**
 
-**A new animated rider in Dirt Jumper:**
-- **Riding:** the rider pedals, the wheels spin, and the rider is drawn bigger than before.
-- **Jumping:** the bike pitches nose-up going up and nose-down coming down. Landings squash the rider and kick up dirt.
-- **Six tricks in the air**, each one animated:
+**New: Ripscout Realms**, a first look at a multiplayer role-playing game drawn in RIP. It's on the Classic Doors menu for staff only. To open it to everyone, clear the item's level in the menu editor.
+- **Your hero:** pick a Warrior, Mage or Rogue. Your character is saved between calls.
+- **A shared world:** nine screens of countryside around Ripscout Town. Everyone in the realm sees everyone else walk around live. **T** talks to the whole realm.
+- **Battles:** slimes, bats, wolves, skeletons and an ogre roam outside town. Walk into one for a turn-based battle: Attack, Magic (Heal, or Fireball for a Mage) or Run.
+- **Getting stronger:** win experience and gold and level up. Rest at the Inn to heal.
 
-| Key | Trick | Points |
-|---|---|---|
-| T (or Down) | Tabletop | 100 |
-| H | No-Hander | 100 |
-| C | Can-Can | 125 |
-| S | Superman | 150 |
-| X | 360 | 250 |
-| B | Backflip | 300 |
-
-- **Combos:** finish one trick and start another before you land. Each extra trick adds 50%.
-- **Bails:** land in the middle of a trick and you bail.
-- **Wipeouts:** the bike tumbles away, the rider flies over the bars, and he lies there seeing stars.
+Also included: the Dirt Jumper tricks and wipeouts from 2.19.1.
