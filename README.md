@@ -87,7 +87,7 @@ From the [latest release](https://github.com/Dialsoft/ripscoutbbs-releases/relea
 3. In DialComm, add a Telnet entry for the server with **Emulation: RIPscrip**.
 4. Call in and choose **New User Signup**. **The first account becomes the Sysop.**
 
-The full manual is the **[Sysop Guide](SYSOP-GUIDE.md)**.
+The full manual is the **[Sysop Guide](download/SYSOP-GUIDE.md)**.
 
 > Hosting note: RipscoutBBS has to run on a Windows PC or server. Web hosts like Netlify can't keep
 > telnet connections open.
