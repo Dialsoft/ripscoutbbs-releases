@@ -420,24 +420,20 @@ If you skip versions, the notes of all of them are there.
 **Sysop Admin > Content Editor** changes how the board looks and what its menus do, live, in RIP. It's saved
 in `content.json` in the data folder.
 
-- **Menus**: click a menu to edit it. You can:
-  - **Add Item**: give it a label, then choose what it opens. That can be a *module* (Message Boards,
-    Teleconference, Who's Online, any single game, the Newsmap, Your Settings, Sysop Admin, Goodbye...) or
-    *another menu*.
-  - Click an item to change its label, hotkey, icon, what it opens, or who can see it (minimum level), move it
-    up or down, or delete it.
-  - **Title**, **Caption**, **Background**, **Side Panel** (the clock and who's-online panel) and **Try It**
-    (opens the menu as a caller sees it).
-  - **Create a new menu**, then add an item on another menu that opens it (a submenu).
-  - Safety: the main menu always keeps its Sysop Admin item, and on any menu, staff can press **%** to open
-    Sysop Admin.
-- **The same menu editing is on the Control Panel's Menus tab**, in your browser: pick a menu on the left, then
-  change its title, caption, background and side panel. Each button is one row: hotkey, label, icon, what it
-  opens (any module, any game or another menu) and the lowest level that sees it. Use the arrows to move a
-  button, the x to remove it, and **+ Add button** to add one. **Save menu** makes it live. **+ New menu** and
-  **Delete menu** are there too. The same safety rules apply: the panel refuses a hotkey used twice, Q on a
-  submenu (it means Back), or a main menu without a Sysop Admin button that staff can see. Icons and
-  backgrounds are still made in RIP; icons you drew show as previews in the panel.
+- **Menu Tree**: the whole board is a tree of pages you define (see *The Menu Tree* below). Click a page to
+  edit it. Menu pages open the menu editor:
+  - **Add Item** adds a selection: give it a label, then choose where it leads. That can be a page, or
+    straight into a *module* (Message Boards, Teleconference, Who's Online, any single game, the Newsmap,
+    Your Settings, Sysop Admin, Goodbye...).
+  - Click a selection to change its label, hotkey, icon, where it leads, the lowest level that sees it, the
+    **Key Needed** and what callers **Without Key** see. You can also move it up or down, or delete it.
+  - **Title**, **Caption**, **Background**, **Side Panel** (the clock and who's-online panel), **Page
+    Settings** (key, /GO, disabled, display file) and **Try It** (opens the page as a caller sees it).
+  - **+ Create a new page** asks for the page's name, its type (menu, module or file page) and its title.
+  - Safety: MAIN always keeps its Sysop Admin selection, and on any menu, staff can press **%** to open Sysop
+    Admin.
+- **The same editing is on the Control Panel's Menu Tree tab**, in your browser, with the whole tree drawn
+  on the left (see below). Icons and backgrounds are still made in RIP; icons you drew show as previews there.
 - In RIP, a menu with more than 12 buttons pages with **< Items** and **Items 13-24 >**.
 - **Icons**: the library. Built-in icons are vector drawings. **Draw a New Icon** opens the pixel editor:
   pick a color on the right, click squares on the big grid, and watch the actual-size and on-a-button previews.
@@ -825,6 +821,76 @@ seconds; any key skips it. When a caller logs off she waves goodbye with the boa
 - **Settings:** Control Panel > Settings > Scout the mascot: at login and goodbye, only at login, only at
   goodbye, or off. Live.
 
+## The Menu Tree
+
+RipscoutBBS builds its menus the way The Major BBS and Worldgroup did: the whole board is a **tree of pages**
+that you define. Every page has a short **name** (MAIN, DOORS, GAMES...) and a **type**:
+
+- **Menu page:** a screen of selections. Each selection has a key, a description, an icon and where it
+  leads: another page, or straight into a module. MAIN, the top of the tree, is the menu callers land on
+  after logging in.
+- **Module page:** enters one **module**. Every feature of the board is a module: Message Boards,
+  Teleconference, Email, Who's Online, each game, the Classic Doors, the User Registry, Sysop Admin...
+  A module page can pass a **command** to its module:
+  - Message Boards: a board's name (or number) opens that board.
+  - File Libraries: a library's name opens that library.
+  - Teleconference: a channel number starts callers on that channel.
+  - Other modules ignore the command.
+- **File page:** shows a screen. That's either text you type in the Control Panel (rules, a welcome, how to
+  join a club...) or a **display file** you put in the **pages** folder inside the data folder. A **.RIP**
+  file (made with RIPaint or any RIP editor) is shown as it is, with a Continue button. A **.ANS** or **.TXT**
+  file is shown as text.
+
+A menu page can also have a display file: your own .RIP screen shown **instead of** the buttons the board
+draws. Give its buttons the selection characters as their commands.
+
+**Every page can:**
+- **need a key** (see Keys and locks below): callers without it can't enter it, whether through a selection
+  or /GO;
+- be **disabled**: callers are told "This option is temporarily unavailable", while you and co-sysops can
+  still go in to test it;
+- be reached with **/GO**, or not. Callers press **/** on any menu to get a list of the pages they may jump
+  to and click one. Untick *Allow /GO* to make a page reachable only through its menu selections.
+
+**Sysop shortcuts in RIP:** press **!** on any menu to edit the page you're on (the Major BBS "EDIT"
+command). **%** still opens Sysop Admin from anywhere.
+
+### Keys and locks
+
+A **lock** is a word, like VIP or GAMES, put on a page or on a selection. Only callers holding that **key**
+get through. Callers hold:
+- **the keys that come with their level.** NEW (10 and up), VALIDATED (20+), TRUSTED (50+), COSYSOP (90+)
+  and SYSOP (100). A Trusted member holds NEW, VALIDATED and TRUSTED.
+- **keys from key rings** (Control Panel > Menu Tree > Key rings). Each ring gives its keys to every member
+  at or above a level, like Worldgroup's classes. For example: level 20 and up gets FILES and GAMES.
+- **keys you give one member** (Control Panel > Users > **Keys**).
+
+You hold every key. For each selection, choose what callers **without** the key see:
+- **Hide:** they don't see it.
+- **Dim:** a grayed-out button.
+- **Show:** a normal button that tells them they don't have the key.
+
+Lock the page the selection leads to as well, or callers can still get there with /GO.
+
+### Control Panel > Menu Tree
+
+- **The tree** (left) starts at MAIN. Each line is a page, with the selection key that reaches it in
+  brackets and its type by color: cyan for menu pages, yellow for module pages, pink for file pages, and
+  gray for selections that go straight into a module. Pages no selection leads to are listed as **orphan
+  pages**; callers reach those with /GO only. Click any page to edit it.
+- **The page editor** (right):
+  - **Every page:** title, type, key needed, Allow /GO and Disabled. **Rename** changes the page's name and
+    updates every selection that leads to it.
+  - **Menu pages:** caption, background, side panel, display file, and the selections table: key,
+    description, icon, leads to (pages first, then modules), level, key needed, and what callers without
+    the key see.
+  - **Module pages:** the module and its command.
+  - **File pages:** the display file, or the text.
+  - **Save page** makes it live.
+- **New page:** name, title and type (and the module, for a module page). It starts as an orphan until you
+  add a selection that leads to it on a menu page.
+- **Key rings:** levels and the keys they get.
+
 ## User Registry and Instant Messages
 
 ### The User Registry (member profiles)
@@ -923,7 +989,7 @@ Callers leave a short line ("Marc was here!") for everyone who calls after them,
 A multiplayer action adventure in RIP, in the spirit of the 1986 Legend of Zelda (a world of screens,
 real-time sword fights, hearts and secrets), shared live by everyone on the board, with an original world.
 It's open to everyone: game **0** in the games room, and **Ripscout Realms** on the Classic Doors menu. To hide
-it from some callers, set the menu item's level in the Content Editor or on the Control Panel's Menus tab.
+it from some callers, set the selection's level or key in the Content Editor or on the Control Panel's Menu Tree tab.
 - **Your hero:** pick a tunic color the first time. You start in Ripscout Town with three hearts and no
   sword. Heroes are saved in `realm.json` (hearts, coins, sword, where you are).
 - **The world:** nine screens (3 x 3) with the town in the middle. Arrows or W A S D walk; walking off an
@@ -1075,7 +1141,8 @@ with a phone camera to open the full article.
 | `users.json` | Accounts. Passwords are stored only as salted PBKDF2-SHA256 hashes (210,000 rounds), so nobody (including you) can read them |
 | `boards.json` | Message areas and messages |
 | `stats.json` | Calls per day and the games' high scores |
-| `content.json` | Menus, icons and backgrounds made in the Content Editor |
+| `content.json` | The Menu Tree (every page), icons and backgrounds made in the Content Editor |
+| `pages\` | Display files for menu and file pages (.RIP, .ANS, .TXT) |
 | `files.json`, `files\` | The File Libraries list and the files themselves (one folder per library) |
 | `mail.json` | Email between members |
 | `audit.log` | The audit trail (one entry per line; `audit-old.log` holds older ones) |
