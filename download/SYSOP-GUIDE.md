@@ -825,6 +825,60 @@ seconds; any key skips it. When a caller logs off she waves goodbye with the boa
 - **Settings:** Control Panel > Settings > Scout the mascot: at login and goodbye, only at login, only at
   goodbye, or off. Live.
 
+## User Registry and Instant Messages
+
+### The User Registry (member profiles)
+
+The User Registry is the classic BBS "registry": members answer a few questions about themselves and
+everyone can browse and search the answers. It's **User Registry** (hotkey **P**) on the Main Menu.
+
+- **Browsing:** the Registry lists everyone who has filled in a profile, newest first, with where they call
+  from and their hobbies. Click a member to read their profile card: a big avatar, their level, when they
+  joined, calls and posts, an **ONLINE NOW** badge if they're on, every answer, and their **About me**.
+  **Find** searches names, answers and About me (try "Commodore" or a town). The **Member List** works
+  the same way: click anyone to see their profile.
+- **Filling it in:** **My Profile** lists the questions. Click a line (or press its letter), type the
+  answer and press **Save** (Enter). Saving an empty answer clears it. **About me** opens the message editor
+  for a few lines. **Preview** shows the card the way others see it.
+- **Privacy:** **Show/Hide Profile** hides a member's answers from everyone else (you and co-sysops can
+  still see them). **Messages On/Off** lets a member turn off instant messages.
+- **Reminder:** a member with an empty profile gets a small card after login. Clicking it opens My Profile.
+
+The default questions are: real first name, job, first computer, computer now, first BBS you called,
+favorite BBS, hobbies, favorite music, game and movie, web page and favorite saying.
+
+### Instant Messages
+
+Instant messages are AIM-style pop-up windows for chatting one-to-one with someone who's online.
+
+- **Starting one:** in **Who's Online**, click a caller to pick them (their row turns yellow) and
+  **double-click** to open a message window with them. You can also pick them and press **Message**, or
+  press **Message** on their profile card. **Profile** and **Page** (the classic one-line page) work on the
+  caller you picked.
+- **The window** opens over whatever screen you're on, with the conversation at the top and a line to type
+  in at the bottom. Press **Enter** to send. Their replies show up in the window the moment they're sent.
+  **Esc**, **Close** or the **X** box shuts the window, and the screen underneath comes back exactly as it was.
+- **Receiving:** if you're at a menu, the window pops up by itself. If you're in a game, the editor or
+  anywhere else, you get a notification card, and the window opens as soon as you're back at a menu.
+- **History:** reopening a window shows what was said before (the last 40 lines by default). Conversations
+  are kept in memory only, never saved to disk, and they're gone after a restart.
+- A caller who has turned messages off gets the offer to page them or send Email instead.
+
+### Control Panel > Profiles
+
+Everything is live, no restart needed:
+
+- **Registry questions:** add, reword, reorder (arrows) and remove questions (up to 14). The wording can be
+  up to 30 characters and each answer can be 5-60 characters. Renaming a question keeps the answers members
+  already gave. Removing one hides its answers, and adding it back brings them back. **Default questions**
+  puts the original 12 back.
+- **Settings:** About me on/off and its number of lines (8). The level needed to browse profiles (10). The
+  login reminder on/off. Instant messages on/off: off means Who's Online offers the classic page. Whether a
+  message pops the window up or only shows a card. The level needed to send messages (10). The conversation
+  lines kept (40). The double-click speed (500 ms; make it bigger if callers find double-clicking hard).
+- **Members' profiles:** everyone who filled one in. Hover over the answers to read them. **Erase** removes
+  a profile that has something in it that shouldn't be there (it goes in the Audit trail).
+
 ## Classic Doors
 
 **Classic Doors** on the Main Menu holds recreations of the extras every 1980s and 90s BBS had. All three are
