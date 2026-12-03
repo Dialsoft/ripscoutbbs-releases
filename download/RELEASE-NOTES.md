@@ -1,14 +1,13 @@
-# RipscoutBBS 2.25.0
+# RipscoutBBS 2.26.0
 
-## The Menu Tree (The Major BBS / Worldgroup style)
-- The whole board is now a **tree of pages** you define. Every page has a short name (MAIN, DOORS, GAMES...) and a type:
-  - **Menu page:** a screen of selections, each leading to another page or straight into a module.
-  - **Module page:** enters one module (Message Boards, Teleconference, Email, any game, the Classic Doors...) and can pass it a command: a board's name, a file library's name or a Teleconference channel.
-  - **File page:** shows text you type, or your own .RIP/.ANS/.TXT screen from the new **pages** folder in the data folder.
-- A menu page can show your own .RIP screen instead of the buttons the board draws.
-- **Keys and locks:** put a key (like VIP) on any page or selection. Callers hold their level's keys (NEW, VALIDATED, TRUSTED, COSYSOP, SYSOP), keys from **key rings** (every member at a level), and keys you give them on the Users tab. Choose whether callers without the key see a selection hidden, dimmed or shown.
-- Any page can be **disabled** ("This option is temporarily unavailable") or kept off **/GO**.
-- **/GO:** callers press / on any menu to jump to any page they may use.
-- **Sysops press ! on any menu** to edit the page they're on.
-- **Control Panel > Menu Tree** (was Menus) draws the whole tree, edits every page by type, makes new pages, renames pages (selections follow), and sets key rings. The RIP Content Editor's Menus is now the Menu Tree too.
-- Existing boards need no changes: every menu became a menu page, and buttons that opened modules keep working.
+## Polls & Questionnaires (new: Polls on the Main Menu)
+- **The Voting Booth:** members start polls (a question and 2-12 choices) and vote with one click. Results show as a bar chart. One vote per member, changeable while the poll is open; who voted for what is never shown. Results can show after voting, any time, or only once the poll closes. Polls close on their date or by hand. New polls get a card at login.
+- **Questionnaires:** write them in Control Panel > Polls, with questions that are a line of text, a pick from a list, yes/no, or a 1-5 rating. Offer one from the menu, once at login, or require it at login (the classic new-user questionnaire). Read every answer in the Control Panel or download them as a CSV for Excel. Optionally let members see the totals or fill it in again.
+
+## More from Menu Magician
+- **Auto-select:** a menu page that sends each caller straight through the first selection they may use - route callers by their keys.
+- **Search** the Menu Tree (in RIP and the Control Panel) for any page that mentions a word.
+- **Swap** two selections in one step.
+- **Warnings** before deleting, retyping or disabling a page someone is on right now; the tree shows who's on each page.
+- The Menu Tree's messages to callers are on the **Texts** tab, so you can reword them.
+- **About & Privacy > Credits** names The Major BBS, Worldgroup and Menu Magician.

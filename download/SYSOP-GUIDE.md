@@ -855,6 +855,22 @@ draws. Give its buttons the selection characters as their commands.
 **Sysop shortcuts in RIP:** press **!** on any menu to edit the page you're on (the Major BBS "EDIT"
 command). **%** still opens Sysop Admin from anywhere.
 
+**More from Menu Magician:**
+- **Auto-select** (menu pages): callers never see the menu. They go straight through the first selection
+  they may use, from the top down. Put locked selections first: for example a VIP selection locked with
+  VIP, then an open one, and each caller lands on the right page by their keys.
+- **Search:** Content Editor > Menu Tree > *Search the tree*, or the search box above the tree in the
+  Control Panel, finds every page that mentions a word. That covers its name, title, caption, module,
+  command, file, text and keys, and any selection's key, label or key needed.
+- **Swap:** swap two selections in one step (**Swap** on a selection in RIP, or the swap button in the
+  Control Panel).
+- **Warnings when callers are on a page:** before you delete a page, change its type or disable it, you're
+  told who is on it right now. The tree marks those pages with a green dot and the number of callers.
+- **Wording:** the messages the Menu Tree shows callers ("This option is temporarily unavailable", "You
+  don't have the key for that yet", the /GO list's title) are on the Control Panel's **Texts** tab under
+  *Menu Tree*, so you can reword them.
+
+
 ### Keys and locks
 
 A **lock** is a word, like VIP or GAMES, put on a page or on a selection. Only callers holding that **key**
@@ -890,6 +906,56 @@ Lock the page the selection leads to as well, or callers can still get there wit
 - **New page:** name, title and type (and the module, for a module page). It starts as an orphan until you
   add a selection that leads to it on a menu page.
 - **Key rings:** levels and the keys they get.
+
+## Polls & Questionnaires
+
+**Polls** on the Main Menu (hotkey **O**) opens two things:
+
+### The Voting Booth
+- Members vote on polls: a question and 2-12 choices. They click their answer, and the results show as a
+  bar chart with each choice's share and count, with their own vote marked.
+- **One vote per member.** They can change it while the poll is open, unless you turn that off.
+- **Who voted for what is never shown** to anyone, including you: only the totals.
+- **New Poll:** members at the level you choose (Validated by default) can start polls. They pick:
+  - the question and the choices;
+  - when results are shown: after voting, any time, or only once the poll closes;
+  - how many days it stays open.
+- The poll's maker or staff can close a poll; staff can delete one.
+- After login, members get a card about new polls they haven't voted on (you can turn this off).
+
+### Questionnaires
+You write these in the Control Panel. Each has a title, an introduction and up to 30 questions. Each
+question is one of:
+- a line of text;
+- a pick from a list (2-8 answers);
+- yes/no;
+- a rating from 1 to 5, shown with stars.
+
+Any question can be marked *needs an answer*.
+
+Each questionnaire can be:
+- **menu only:** found under Polls > Questionnaires;
+- **asked once at login,** with a Later button;
+- **required at login:** the classic new-user questionnaire, which members fill in before they reach the
+  main menu.
+
+You can also let members fill it in again, show members the totals for pick, yes/no and rating questions,
+or close it.
+
+### Control Panel > Polls
+- **Polls:** every poll with its votes. Hover a question to see the totals for each choice. Close, reopen
+  or delete any poll.
+- **Voting Booth settings** (all live):
+  - the level needed to vote (10) and to start a poll (20);
+  - the most choices (8) and the open polls per member (3);
+  - how long closed polls are kept (forever by default);
+  - whether members can change their vote;
+  - the login card about new polls.
+- **Questionnaires:** write and edit them, and read every answer in the table. **Download answers (CSV)**
+  opens in Excel. **Erase answers** asks everyone again.
+
+On the Menu Tree, a module page for *Polls & Questionnaires* with the command **polls** opens the Voting
+Booth directly, and **questionnaires** opens the questionnaires.
 
 ## User Registry and Instant Messages
 
@@ -1142,6 +1208,7 @@ with a phone camera to open the full article.
 | `boards.json` | Message areas and messages |
 | `stats.json` | Calls per day and the games' high scores |
 | `content.json` | The Menu Tree (every page), icons and backgrounds made in the Content Editor |
+| `polls.json` | Polls, votes, questionnaires and their answers |
 | `pages\` | Display files for menu and file pages (.RIP, .ANS, .TXT) |
 | `files.json`, `files\` | The File Libraries list and the files themselves (one folder per library) |
 | `mail.json` | Email between members |
