@@ -316,7 +316,28 @@ newsgroup as a message area. Replies and new posts written here go out to Usenet
 **Getting a news server.** **Eternal September** (eternal-september.org) is free: register with your email
 and you get a login for `news.eternal-september.org`. Your internet provider or a paid Usenet service work too.
 
-**Setting it up** (Sysop Admin > Networks > Usenet, or the Control Panel's Networks tab). Click a row to change it.
+**The easy way: Easy Usenet setup** (the top of the Control Panel's **Networks** tab, or **Easy Setup** in Sysop
+Admin > Networks > Usenet):
+
+1. **Provider:** pick your Usenet service. *Fast Usenet*, Eternal September (free), Newshosting, Easynews,
+   UsenetServer, NewsDemon and Tweaknews are listed. Picking one fills in the server, the port and the
+   encryption for you; Fast Usenet uses `secure.fastusenet.org`, port 563, encrypted.
+2. **Username and Password:** your login at that service.
+3. **Test login and turn on:** the board logs in to check them. If the login works, it saves everything
+   and turns Usenet on. If not, it says why in plain words (wrong password, no such server, port blocked)
+   and saves nothing.
+4. **Pick newsgroups:**
+   - **Add the retro & BBS starter set** adds a ready-made set of text groups your server carries: alt.bbs,
+     alt.folklore.computers, comp.sys.cbm, comp.sys.apple2, comp.sys.atari.8bit, comp.sys.amiga.misc,
+     classic video games and more.
+   - Or type a word in **Search your server's groups** (commodore, bbs, arcade...), tick the groups you
+     want and press **Add ticked groups**. The first search downloads the server's list, which can take a
+     minute on a big provider. Binary (file) groups are left out, since the board shows text discussions.
+
+Each group becomes a message area, and its newest articles arrive within a minute.
+
+**Advanced settings** (below the easy setup, or the rows in Sysop Admin > Networks > Usenet): for any
+other news server, or to fine-tune. Click a row to change it.
 
 | Setting | What it is |
 |---|---|
