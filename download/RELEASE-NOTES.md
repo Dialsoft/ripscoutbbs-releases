@@ -1,3 +1,11 @@
+# RipscoutBBS 2.30.6
+
+## Fixed
+- **Tagline cut off.** The Control Panel's Tagline box stopped at 45 characters, so a longer slogan lost its
+  last letters. The tagline can now be up to 60 characters (in the Control Panel, first-run setup and the
+  board's own Board Settings form), and the welcome screen draws a very wide one in a smaller typeface so
+  it is never cut off. Retype the end of your tagline after updating.
+
 # RipscoutBBS 2.30.5
 
 ## Control Panel: a real phone layout
