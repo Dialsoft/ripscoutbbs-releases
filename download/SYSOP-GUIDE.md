@@ -1025,7 +1025,9 @@ working. Cell (mobile data) networks almost always block callers coming in, so r
   put display files in its **pages** folder.
 - **Name lookups** (Usenet, echomail hubs, news feeds) use the phone's own DNS servers, falling back to
   1.1.1.1 and 8.8.8.8.
-- It needs a 64-bit phone, which covers every phone from the last several years.
+- It runs on Android 7.0 and newer, on 64-bit and older 32-bit ARM phones (a Galaxy Note 8 is fine), and on
+  Intel-based tablets and Chromebooks. An old phone is a good fit: it uses little power, its battery rides
+  out power cuts, and no PC has to stay on.
 - **Uninstalling the app deletes the board's data.** Back up the `bbsdata` folder first.
 
 ## User Registry and Instant Messages
