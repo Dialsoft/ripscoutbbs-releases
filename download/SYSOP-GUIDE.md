@@ -679,6 +679,22 @@ From the main menu, **Games** (**BMX Games** with the BMX pack) offers ten games
   apple adds a segment and scores 10 x the level; every 5 apples is a new level and the snake speeds up. A
   gold star shows up now and then for a few seconds (it blinks before it goes) and is worth 50 x the level.
   Hitting the wall or your own tail ends the game. P pauses.
+- **Line Lasso** (game **B** in the games room): claim the screen with lines. Your marker runs along the
+  edges. Hold **Space** and steer with the arrows to cut a line into the open space. When the line reaches an
+  edge again, the side without the **Whirl** fills in and is yours. Claim the target (75% by default) to
+  clear the level; each percent over it is a bonus. Press **Z** for Slow mode: you draw at half speed, but
+  it scores double.
+  - The spinning **Whirl** costs a life if it touches your line or you while you're drawing.
+  - **Sparks** run along the edges; don't let them catch you.
+  - Stop in the middle of a line and the **Fuse** burns along it toward you.
+  - **Demo:** the title screen starts a demo that plays itself after 10 idle seconds. It loops (title,
+    demo, title...) until someone presses a key, which makes it good for a store window or a TV set. A Menu
+    Tree module page for Line Lasso with the command **demo** starts straight in the demo.
+  - **Settings** are in the Control Panel's **High Scores** tab and are live: the title on the title screen
+    (use a name you have the rights to show), Classic or **Holiday** colors (green and red claims, a
+    snowflake Whirl, an ornament marker and falling snow), the target, lives, speed, Sparks, fuse time and
+    the demo delay.
+  - All of its artwork is original.
 - **Smooth controls in DialComm:** DialComm 1.9.21 and later tell the board when an arrow key or Space goes
   down and comes back up, so the paddle, the ship, the periscope, falling blocks, the car and your hero in
   Realms move smoothly for exactly as long as you hold a key, without the keyboard's auto-repeat pause and

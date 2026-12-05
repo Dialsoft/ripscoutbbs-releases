@@ -1,8 +1,10 @@
-# RipscoutBBS 2.27.0
+# RipscoutBBS 2.28.0
 
-## Easy Usenet setup
-- New **Easy Usenet setup** at the top of the Control Panel's **Networks** tab (and **Easy Setup** in Sysop Admin > Networks > Usenet).
-- **Pick your provider** - Fast Usenet, Eternal September (free), Newshosting, Easynews, UsenetServer, NewsDemon or Tweaknews - and the server, port and encryption are filled in for you. Just type your username and password.
-- **Test login and turn on** checks the login first, then saves and turns Usenet on. If it fails, it tells you why in plain words (wrong password, no such server, port blocked) and saves nothing.
-- **Add the retro & BBS starter set** adds alt.bbs, alt.folklore.computers, comp.sys.cbm, comp.sys.apple2, comp.sys.atari.8bit, comp.sys.amiga.misc, classic video games and more - whichever your server carries.
-- **Search your server's groups** by word, tick the ones you want, and add them in one click. Binary (file) groups are left out.
+## Line Lasso (new game: B in the games room)
+- Claim the screen, line by line: run along the edges, hold SPACE to cut a line into the open space, and when it reaches an edge the side without the Whirl fills in. Claim 75% to clear the level. Z = slow draw for double points.
+- The spinning Whirl, Sparks running along the edges, and a Fuse that burns along your line if you stop.
+- **Self-playing demo:** after 10 idle seconds on the title screen the game plays itself, looping until a key is pressed - made for a store window or a TV set. A Menu Tree module page with the command `demo` starts straight in it.
+- **Holiday theme:** green and red claims, a snowflake Whirl, an ornament marker and falling snow on the title screen.
+- Settings on the Control Panel's High Scores tab (all live): the title-screen name, Classic or Holiday colors, target, lives, speed, Sparks, fuse time and demo delay.
+- Original artwork throughout.
+- The games room now holds up to twelve games (six a row).
