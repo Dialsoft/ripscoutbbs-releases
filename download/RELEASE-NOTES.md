@@ -1,3 +1,15 @@
+# RipscoutBBS 2.30.7
+
+## Fixed
+- **Games room: overlapping text and pictures.** The room had been squeezed to six narrow tiles a row, so
+  names were cut short, score lines ran into the next tile and some pictures spilled out of their frames.
+  It is back to four wide tiles a row (three rows, room for twelve games): full names, pictures inside
+  their frames, and one line under each - the best score so far, or how to play if nobody has yet.
+- **Spoke Breaker: little black boxes.** Starting a new level could punch a black box into a fresh brick,
+  and losing a wheel could punch one into the floor. Both gone.
+- **Android: the board's clock was hours off** (it ran on UTC, 5 hours ahead in New Jersey). The board now
+  uses the phone's time zone for the status bar clock, message dates and logs.
+
 # RipscoutBBS 2.30.6
 
 ## Fixed
