@@ -1,3 +1,16 @@
+# RipscoutBBS 2.30.5
+
+## Control Panel: a real phone layout
+- On a phone (or any narrow window) the Control Panel now lays itself out for the screen instead of
+  shrinking the PC page: everything stacks in one column, the tab bar slides sideways, wide tables slide
+  inside their card, and buttons and boxes are finger-sized. Upright and sideways. PC windows are unchanged.
+
+## Android: updating
+- The Control Panel's **Updates** tab can now get the update on the phone: **Check now**, then the red
+  **Download version X to this phone** button.
+- The update button (there and on the app's main screen) opens the download in the phone's browser. When
+  it finishes, tap **Open**, then **Install** - the same as installing by hand, without typing the link.
+
 # RipscoutBBS 2.30.4
 
 ## Android
