@@ -206,7 +206,9 @@ Click a user to open their account card.
 - You can't demote, lock or delete yourself, and a Co-Sysop can't change a Sysop.
 
 ### Board Settings
-Click a row (or press its letter) to change it.
+Click a row (or press its letter) to change it. The text and number settings (BBS name through Location,
+Telnet port, Max nodes, Idle timeout and Finger server port) open together in one pop-up form with the cursor
+in the one you clicked: Tab between them, then Save.
 | Setting | Notes |
 |---|---|
 | BBS name, Sysop name, Tagline, Location | Shown on the screens. The tagline appears on the welcome screen |
@@ -605,6 +607,11 @@ RipscoutBBS uses the two kinds of sound BBSes had:
 Each caller can turn the board's sounds off or on in **Your Settings > Sound**. The **RIP Showcase** has a
 Sound page (page 8) with a button for every effect and a few tunes.
 
+Only those six RIP sound names are ever sent. (Line Lasso in 2.28-2.29 asked for a "TADA" sound when you
+cleared a level; that isn't a RIP sound, so DialComm popped up "The BBS is asking for your tada" as if it
+wanted you to type something. Fixed in 2.30.0: the level-clear sound is now the phaser, and the board
+refuses to send any sound name terminals don't know.)
+
 ## 10. Email and notifications
 
 **Email** on the main menu is private mail between members: a mailbox (blue = unread), Read, Reply (with the
@@ -735,6 +742,24 @@ works like any Windows dialog: **Tab** or **Down** goes to the next box, **Shift
 previous one, **clicking** a box puts the cursor there, and what's already typed stays put. **Enter** moves on,
 or submits when it's the last box or every box is filled in; the screen's main button (Login, Save...) submits
 from anywhere; **Esc** or **Cancel** cancels. In the signup wizard, Shift+Tab goes back a step.
+
+Since 2.30.0 every place you type something works this way, with the blinking cursor showing in the box
+you're typing in:
+- **Pop-up forms.** Screens that used to ask one question at a time now show all their boxes in one pop-up,
+  with the cursor in the one you clicked: Board Settings (name, sysop, tagline, location, telnet port, max
+  nodes, idle timeout, finger port), Add link and changing a link, My Profile (every Registry question at
+  once), New poll (the question, all the choices and the closing days), a Menu Tree page's title / module
+  command / display file / key, a selection's label / hotkey / key, and the Usenet Easy Setup login.
+  A value that doesn't fit (a port of 99999, say) is pointed out, and the form comes back with the cursor in
+  that box; nothing is saved until everything checks out.
+- **One-box pop-ups** (a name, a search word...) use the same box, so Enter saves and Esc cancels.
+- **Long answers.** When an answer is allowed to be longer than its box (a poll question can be 100
+  characters), the text slides left as you type; when you Tab away the box shows the start with a **>**
+  meaning there's more.
+
+Every pop-up has a small **[X]** at the top right of its title bar, just like Windows: it closes the pop-up
+the same way Esc, Cancel or Back would (on a yes/no question it picks the safe answer). Notification cards
+(new mail, a page, a new poll) have one too; clicking it takes the card away at once.
 
 ### The classic RIP art pack (one click)
 
