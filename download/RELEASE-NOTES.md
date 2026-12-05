@@ -1,3 +1,10 @@
+# RipscoutBBS 2.30.2
+
+## Android: no more "harmful app" warning
+- 2.30.1 could install its own updates, and Google Play Protect warned that it was a "harmful app" because
+  of that ability. 2.30.2 drops it: **Update to version X** now opens the download in Chrome. When it
+  finishes, tap the download, then **Install**. Skip 2.30.1.
+
 # RipscoutBBS 2.30.1
 
 ## Android: the phone updates itself

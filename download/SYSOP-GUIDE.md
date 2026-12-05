@@ -1043,13 +1043,12 @@ working. Cell (mobile data) networks almost always block callers coming in, so r
 **Things that are different on a phone:**
 - **The telnet port** is set on the app's screen and must be 1024 or higher (Android doesn't let apps use
   port 23). After changing it, tap Stop and Start.
-- **Updates (2.30.1 and newer)** install from the phone itself. Each time you open the RipscoutBBS app it
-  checks for a new version; when there is one, the button reads **Update to version X**. Tap it: the app
-  downloads the new version and Android shows its own "update this app?" screen - tap Install. The first time,
-  Android asks you to allow "Install unknown apps" for RipscoutBBS (turn on **Allow from this source**, go
-  back, tap Update again). Your board and its data stay, and if the board was running it starts again by
-  itself after the update. The Control Panel's Check for updates also tells you when a phone update is
-  waiting. (Copies older than 2.30.1 can't do this: install 2.30.1 once by hand from the download link.)
+- **Updates (2.30.2 and newer):** each time you open the RipscoutBBS app it checks for a new version; when
+  there is one, the button reads **Update to version X**. Tap it: Chrome downloads the new version - tap the
+  download (or its notification), then **Install**. Your board and its data stay, and if the board was
+  running it starts again by itself after the update. The Control Panel's Check for updates also tells you
+  when a phone update is waiting. (2.30.1 tried to install updates by itself, and Google Play Protect warned
+  that it was a "harmful app" because of that ability. 2.30.2 leaves the installing to Chrome; skip 2.30.1.)
 - **Turning the phone:** the app's screen and the Control Panel turn with the phone (when the phone's
   auto-rotate is on). The Control Panel refits itself to the new width after each turn; pinch to zoom in.
 - **Files:** the board's data folder is in the phone's storage under
