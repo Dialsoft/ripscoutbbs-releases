@@ -1,3 +1,14 @@
+# RipscoutBBS 2.30.3
+
+## Android
+- The app's screen now says whether the phone's **auto-rotate is ON or OFF**, whether the screens should
+  turn when you turn the phone, and which way it is showing now. When it's off, a button opens the phone's
+  rotation setting. It updates as you flip the setting.
+- **Check for updates** now answers with a pop-up message, so a check that finds nothing no longer looks
+  like nothing happened.
+- **Update to version X** now downloads with Android's own download manager: the download shows in the
+  notification shade with a progress bar. When it finishes, tap it there, then tap **Install**.
+
 # RipscoutBBS 2.30.2
 
 ## Android: no more "harmful app" warning
