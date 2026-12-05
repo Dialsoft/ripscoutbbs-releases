@@ -1,10 +1,13 @@
-# RipscoutBBS 2.28.0
+# RipscoutBBS 2.29.0
 
-## Line Lasso (new game: B in the games room)
-- Claim the screen, line by line: run along the edges, hold SPACE to cut a line into the open space, and when it reaches an edge the side without the Whirl fills in. Claim 75% to clear the level. Z = slow draw for double points.
-- The spinning Whirl, Sparks running along the edges, and a Fuse that burns along your line if you stop.
-- **Self-playing demo:** after 10 idle seconds on the title screen the game plays itself, looping until a key is pressed - made for a store window or a TV set. A Menu Tree module page with the command `demo` starts straight in it.
-- **Holiday theme:** green and red claims, a snowflake Whirl, an ornament marker and falling snow on the title screen.
-- Settings on the Control Panel's High Scores tab (all live): the title-screen name, Classic or Holiday colors, target, lives, speed, Sparks, fuse time and demo delay.
-- Original artwork throughout.
-- The games room now holds up to twelve games (six a row).
+## RipscoutBBS for Android (new)
+- **RipscoutBBS-Android.apk** runs the whole board on an Android phone or tablet (64-bit): the same RIP screens, games, Teleconference and Control Panel.
+- Tap **Start the board** - it runs in the background with a notification, and keeps answering callers with the screen off.
+- **Open the Control Panel** shows the full Control Panel inside the app.
+- The app shows the phone's Wi-Fi address and port for callers; set the telnet port (1024 or higher), start with the phone, and allow it to run unrestricted by the battery saver.
+- For callers from the internet, forward the port on your router to the phone (cell networks usually block incoming callers).
+- Updates come as a new APK; install it over the old one and your board's data stays.
+- See "Running the board on an Android phone" in the Sysop Guide.
+
+## Also
+- Name lookups work on Android (it uses the phone's DNS servers).

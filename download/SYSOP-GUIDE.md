@@ -994,6 +994,40 @@ or close it.
 On the Menu Tree, a module page for *Polls & Questionnaires* with the command **polls** opens the Voting
 Booth directly, and **questionnaires** opens the questionnaires.
 
+## Running the board on an Android phone
+
+RipscoutBBS also runs on Android phones and tablets: the same board, the same Control Panel, the same games
+and RIP screens. Get **RipscoutBBS-Android.apk** from the downloads page, open it on the phone and allow it
+to install (Android asks you to allow installs from your browser or file manager the first time).
+
+**Using it:**
+1. Open **RipscoutBBS** and tap **Start the board**. A notification says it's running. Android keeps the board
+   going in the background while that notification is up.
+2. The screen shows the phone's address on your Wi-Fi, for example `192.168.1.57 port 2323`. Callers on the
+   same network connect to it with DialComm or any telnet/RIP terminal.
+3. **Open the Control Panel** shows the same Control Panel as on Windows, inside the app: all the tabs, all
+   the settings, all live.
+4. Tap **Let it run with the screen off** and allow RipscoutBBS to run unrestricted. Otherwise Android may
+   pause it to save battery, and callers can't get in while the screen is off.
+5. Tick **Start the board when the phone starts** to have it come back by itself after a restart.
+
+**Callers from the internet:** forward the telnet port (2323 by default) on your router to the phone's Wi-Fi
+address, the same way you would for a PC. Give the phone a fixed address in your router so the forward keeps
+working. Cell (mobile data) networks almost always block callers coming in, so run the board on Wi-Fi.
+
+**Things that are different on a phone:**
+- **The telnet port** is set on the app's screen and must be 1024 or higher (Android doesn't let apps use
+  port 23). After changing it, tap Stop and Start.
+- **Updates** come as a new version of the app. Install the new APK over the old one; your board and its
+  data stay. The board's own self-updater is switched off on Android.
+- **Files:** the board's data folder is in the phone's storage under
+  `Android/data/com.dialsoft.ripscoutbbs/files/bbsdata`. You can reach it from a PC over USB, for example to
+  put display files in its **pages** folder.
+- **Name lookups** (Usenet, echomail hubs, news feeds) use the phone's own DNS servers, falling back to
+  1.1.1.1 and 8.8.8.8.
+- It needs a 64-bit phone, which covers every phone from the last several years.
+- **Uninstalling the app deletes the board's data.** Back up the `bbsdata` folder first.
+
 ## User Registry and Instant Messages
 
 ### The User Registry (member profiles)
