@@ -1,3 +1,14 @@
+# RipscoutBBS 2.30.4
+
+## Android
+- **The top of the screen no longer runs off under the status bar.** On newer Android versions the app's
+  screen and the Control Panel were drawn underneath the status bar, camera cutout and navigation bar. Both
+  now stay clear of them, upright and sideways.
+- **You choose how the screen turns.** A new **Screen** button on the app's screen steps through four
+  choices, each taking effect at once, for the app's screen and the Control Panel alike:
+  turns whenever you turn the phone (even with the phone's Auto rotate switch off), always upright, always
+  sideways, or follow the phone's Auto rotate switch.
+
 # RipscoutBBS 2.30.3
 
 ## Android
