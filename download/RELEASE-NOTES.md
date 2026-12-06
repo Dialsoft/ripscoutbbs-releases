@@ -1,3 +1,22 @@
+# RipscoutBBS 2.36.0
+
+## QWK networks: shared message areas with other BBSes (DOVE-Net and others)
+- **Control Panel > Networks > Easy QWK network setup.** Type your QWK-ID and password, press Test login,
+  then Save and turn on. DOVE-Net's hub is filled in; any other Synchronet-style QWK hub can be typed under
+  Advanced.
+- The board calls the hub on a schedule (every 6 hours to start; "Call the hub now" any time), sends what
+  your callers wrote and brings back what is new. It calls out by FTP: **nothing to forward on the router**.
+- **Each conference becomes a message area, made automatically** and named after the conference, the first
+  time mail arrives for it.
+- The network's access rules are applied by themselves: visitors and unvalidated accounts cannot post to
+  network areas; DOVE-Net's sysop-only conferences are made for co-sysops and up, and its announcements
+  conference is read-only.
+- Replies are linked to the message they answer, duplicates are filed once, text arrives as plain text, and
+  network messages show "via QWK" next to the sender.
+- The one step the board cannot do for you: creating your QWK account on the hub. The card walks you
+  through it (for DOVE-Net: telnet to vert.synchro.net, log on as New with your QWK-ID as the name).
+- The Sysop Guide has a new chapter, "QWK networks (DOVE-Net and others)".
+
 # RipscoutBBS 2.35.0
 
 ## MRC Chat: live chat with other kinds of BBS

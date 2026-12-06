@@ -1468,6 +1468,72 @@ everybody else's lines. A preview shows the result and each click takes effect a
 Members choose chat colors** in the Control Panel switches this off for the whole board (everyone then gets
 the automatic color for their name; their choices are kept for when you switch it back on).
 
+## QWK networks (DOVE-Net and others)
+
+A QWK network shares **message areas** between BBSes, the classic way. One board is the *hub*; yours is a
+*node* with an account on it. A few times a day your board calls the hub, sends what your callers wrote and
+brings back what everyone else wrote. Each area on the network is a numbered *conference*; here each
+conference becomes an ordinary message area, **made automatically** the first time mail arrives for it.
+
+**DOVE-Net** is the best-known QWK network: about twenty conferences (general chat, hardware and software
+help, programming, ham radio, hobbies, sports and more) carried by hundreds of boards. It takes any QWK-capable
+BBS, with no application to wait for.
+
+The board calls out (by FTP), so there is **nothing to forward on your router**.
+
+### Setting it up (Control Panel > Networks > Easy QWK network setup)
+1. **Pick a QWK-ID** for your board: 2 to 8 letters and digits, starting with a letter, no spaces (for
+   example `RIPSCOUT`). It must be one no other board on the network uses.
+2. **Get an account on the hub.** This is the one step the board cannot do for you. For DOVE-Net:
+   - Connect to `vert.synchro.net` by telnet (DialComm works).
+   - Log on as `New`. For the user name type **your QWK-ID**, even if you already have an account there.
+   - Answer **Yes** to "Is this account to be used for QWK Networking (DOVE-Net)?" and write down the password.
+   - At the `QWK:` prompt, pick the DOVE-Net sub-boards and set them **On**. If you are asked about packet
+     options: archive type **ZIP**, messages from you **No**; the other defaults are fine.
+3. Back in the Control Panel, choose the **Network** (DOVE-Net is filled in), type **Your QWK-ID** and the
+   **Password**, and press **Test login**.
+4. Press **Save and turn on**. The board calls the hub at once. Conferences appear as message areas as their
+   mail arrives; the first calls can take a while, because the hub sends at most 10,000 messages per call.
+
+For **another QWK hub**, choose *Another QWK hub* and type its details under **Advanced**: the hub's FTP
+address and the hub's own QWK-ID (its sysop tells you both). The hub must send ZIP packets and take calls by
+FTP, which Synchronet hubs do.
+
+### The card
+| Item | What it is |
+|---|---|
+| Status | When the last call was and how it went, in plain words |
+| Call the hub now | Calls at once instead of waiting for the schedule |
+| On the board now | The conferences that are message areas here, with their conference numbers |
+| The log | What happened on the last few calls |
+| Turn off | Stops the calls. Areas and messages stay; turn it on again and it picks up where it left off |
+
+**Advanced:**
+
+| Setting | Default | What it is |
+|---|---|---|
+| Hub FTP address, FTP port | dove.synchro.net, 21 | Where packets are exchanged |
+| Hub's QWK-ID | VERT | The hub's own ID; it names the packet files (`VERT.QWK` in, `VERT.REP` out) |
+| Call the hub every | 6 hours | Four times a day is what DOVE-Net suggests. Half an hour is the fastest allowed |
+| Tagline | your BBS name and address | The line under every message your callers send out, after ` * RipScout BBS * ` |
+| New conferences | make an area automatically | Off = only conferences you already have areas for are carried |
+
+### Good to know
+- **Who may post:** visitors and brand-new (unvalidated) accounts can read network areas but not post to them,
+  which networks require. On DOVE-Net the board also follows the network's own rules by itself: the sysop
+  conferences (Synchronet Sysops, DOVE-Net Sysops Only, Synchronet Data) are made for co-sysops and up only,
+  and Synchronet Announcements is read-only. **Please leave those as they are**: a board that opens them can
+  lose its DOVE-Net access. Do not pass DOVE-Net conferences on to other networks without permission.
+- **Renaming, access, removing:** a QWK area is an ordinary message area (Message Areas tab). To stop
+  carrying a conference, delete its area and set it Off in your account on the hub.
+- **Messages from the network** show *via QWK* next to the sender. Text arrives as plain text (color codes
+  are removed), and a message that arrives twice is filed once.
+- **Subjects and names** on a QWK network are at most 25 characters; longer ones from your callers are cut
+  when sent.
+- **Private mail** to your QWK account on the hub is not brought over; read it on the hub.
+- **The password** travels the way QWK hubs expect it, over plain FTP, so use one you use nowhere else.
+- Files: `qwk\seen.json` in the data folder remembers which messages have been filed (kept 90 days).
+
 ## MRC Chat (chat with other kinds of BBS)
 
 MRC (Multi Relay Chat) is a live chat network of the BBS world. Unlike the RipScout Network above, which only
@@ -1612,6 +1678,7 @@ with **Save a copy**.
 | `themes\` | Theme packs you made or imported with the Theme Pack Maker (one `.rstheme` file each) |
 | `audit.log` | The audit trail (one entry per line; `audit-old.log` holds older ones) |
 | `usenet\seen.json` | Usenet: Message-IDs already filed (duplicate check) |
+| `qwk\seen.json` | QWK networks: messages already filed or sent (duplicate check) |
 | `ftn\` | Echomail: `outbound` (packets waiting to go), `inbound` (just received), `bad` (files that were not mail), `seen.json` (duplicate check) |
 | `RipscoutBBS.log` | The same log lines shown in the console |
 
