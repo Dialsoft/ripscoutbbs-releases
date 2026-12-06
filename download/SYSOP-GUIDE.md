@@ -1068,6 +1068,9 @@ working. Cell (mobile data) networks almost always block callers coming in, so r
   newer Android versions, which draw apps edge to edge.
 - **The clock (2.30.7):** the board uses the phone's time zone for the status bar clock, message dates and
   logs. (Before 2.30.7 the phone version ran on UTC.)
+- **Backups on a phone (2.31.0):** the Backup tab works the same as on a PC. **Back up now** and **Save a copy**
+  open Android's own "where to save" screen (Downloads, Google Drive...), and **Choose a backup file...** opens its
+  file picker. See *Backup, restore and moving a board*.
 - **Files:** the board's data folder is in the phone's storage under
   `Android/data/com.dialsoft.ripscoutbbs/files/bbsdata`. You can reach it from a PC over USB, for example to
   put display files in its **pages** folder.
@@ -1319,6 +1322,81 @@ with a phone camera to open the full article.
   right away. Erase every line to go back to the theme pack's default list.
 - A feed that fails is skipped and logged in the console, and the rest still show. The status line under the
   map says how many feeds answered.
+
+## Backup, restore and moving a board
+
+The Control Panel's **Backup** tab (2.31.0) packs the whole board into one file and puts it back, on this
+machine or any other PC or phone. You never have to find or copy folders yourself.
+
+### What is in a backup
+
+One file, named for your board, the date and the version, ending in **.rsbackup**. It holds members,
+messages, mail, menus, polls, scores, settings, your display pages and (unless you untick it) the file
+libraries. It does not hold things that belong to the machine rather than the board: the Control Panel's own
+address and key, the log file, and older backups.
+
+### Making a backup
+
+1. Open the **Backup** tab.
+2. Leave **Include the file libraries** ticked unless your libraries are large and kept elsewhere too.
+3. Optional: type a **password**. The file is then encrypted, so nobody who finds it can read your members'
+   email addresses or private mail. You need the same password to restore. A forgotten password cannot be
+   recovered, so write it down.
+4. Click **Back up now**. The board keeps running. On a PC the file downloads; on a phone you choose where to
+   keep it (Downloads, Google Drive and so on). A copy also stays in the board's backups folder.
+
+Keep at least one backup somewhere other than the machine the board runs on.
+
+### Restoring
+
+1. Open the **Backup** tab and click **Choose a backup file...** (or **Restore...** next to one in the list).
+2. You are shown what the file holds: the board's name, its sysop, how many members, when and where it was
+   made and by which version. Nothing has changed yet. A backup with a password asks for it first.
+3. **Keep this machine's network settings** is ticked by default: this machine keeps its own telnet, link
+   and finger ports and public address, and everything else comes from the backup. Leave it ticked when
+   moving to a different machine (a PC's port 23 is not allowed on a phone, for example). Untick it when
+   restoring onto the same machine and you want the ports from the backup too.
+4. Click **Restore this backup** and confirm. Callers online are told and disconnected, and the board
+   restarts, which takes a few seconds. The page reloads by itself showing the restored board.
+
+The board as it was just before the restore is kept in the backups folder (**before-restore-** and the date
+and time), so a restore can be undone. How many of those are kept is a setting (2 by default).
+
+If the file is damaged, cut off, has the wrong password or is not a RipscoutBBS backup, the restore stops
+with a plain message and **nothing is changed**.
+
+### Moving to another PC or phone
+
+1. On the old machine: **Back up now** and keep the file (USB stick, email, Google Drive).
+2. On the new machine: install RipscoutBBS and start it. On the first-run setup screen you can click
+   **Restore a backup instead** and skip the setup.
+3. In the **Backup** tab there: **Choose a backup file...**, check it is your board, **Restore this backup**.
+4. Point your router's port forward at the new machine, and stop the board on the old one (two copies of
+   the same board should not both be answering calls).
+
+A backup from Windows restores on Android and the other way around.
+
+### Versions
+
+Versions do not have to match. A newer RipscoutBBS always reads an older board: the data is brought up to
+date when it loads. The one case that cannot work is a backup from a **newer** version than the copy doing
+the restore; the Backup tab says so and sends you to the Updates tab first. Since a fresh install is always
+the current version, moving a board also brings it up to date. (That is why the program is not packed into
+the backup: it would only carry an old copy along.)
+
+### Automatic backups
+
+| Setting | What it does |
+|---|---|
+| Back up every day | Makes a backup by itself once a day. Off by default |
+| At (hour) | The hour it runs, by the machine's clock (4 AM by default). A machine that was off then catches up soon after it starts |
+| Keep the last | How many automatic backups to keep (7 by default, 1-60). Older ones are deleted. Backups you make yourself are never deleted automatically |
+| Include the file libraries | Whether automatic backups include the file libraries |
+| Keep before-restore copies | How many "board as it was before a restore" copies to keep (2 by default, 0-10) |
+
+All of these are live. Automatic backups have no password and stay in the backups folder on the same
+machine, so they protect against mistakes, not against losing the machine: save a copy elsewhere now and then
+with **Save a copy**.
 
 ## 14. The data folder
 

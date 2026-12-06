@@ -1,3 +1,23 @@
+# RipscoutBBS 2.31.0
+
+## Backup, restore and moving a board
+- New **Backup** tab in the Control Panel. **Back up now** packs the whole board into one file (members,
+  messages, mail, menus, polls, scores, settings, display pages and the file libraries). The board keeps
+  running while it is made.
+- **Restore**: choose a backup file and you are shown which board it is, when it was made and by which
+  version before anything changes. Restoring takes a few seconds, and the board as it was is kept so a
+  restore can be undone.
+- **Move to another PC or phone**: install RipscoutBBS there and restore. A backup from Windows restores on
+  Android and the other way around. The first-run setup screen has a **Restore a backup instead** button.
+- **Versions do not have to match.** A newer RipscoutBBS always reads an older board. A backup from a newer
+  version than the copy doing the restore says "update first".
+- **Optional password** encrypts the backup file.
+- **Keep this machine's network settings** (ticked by default) keeps the new machine's ports.
+- **Automatic daily backups**: the hour, how many to keep and whether to include the file libraries are
+  settings, all live.
+- On Android, saving and choosing a backup use the phone's own file screens (Downloads, Google Drive...).
+- A damaged, cut-off or wrong-password file is refused with a plain message and nothing is changed.
+
 # RipscoutBBS 2.30.7
 
 ## Fixed
