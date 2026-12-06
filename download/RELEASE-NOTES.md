@@ -1,3 +1,8 @@
+# RipscoutBBS 2.36.1
+
+- Fixed: in the Easy QWK network setup card, the Network box ran over the Status column.
+- New how-to videos: MRC Chat and QWK networks.
+
 # RipscoutBBS 2.36.0
 
 ## QWK networks: shared message areas with other BBSes (DOVE-Net and others)
