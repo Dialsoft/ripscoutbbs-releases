@@ -1,3 +1,20 @@
+# RipscoutBBS 2.37.0
+
+## New game: Chinfighter (BBS Edition)
+- Angry Arcades' run-and-jump game, rebuilt for RIP. One hero, one chin: stomp enemies or knock them out
+  with a chin strike, through the Boardwalk, the Rooftops, the Factory and the Gym, then Coach Grumble, then
+  around again, faster.
+- Each level is three screens; walking off the right edge flips to the next. Coins, prize blocks, spikes,
+  pits, a time bonus, an extra life every 50 coins, and a saved high score list.
+- Keys: arrows run (hold them in DialComm), Space jumps, X is the chin strike, Down in the air is a ground
+  pound. Games room, key B.
+
+## Solitaire: Draw Three
+- Press **T** (or the Turn 3 button) to switch between Draw One and Draw Three. In Draw Three each click on
+  the deck turns three cards, fanned so all three show; only the top one can be played.
+- Draw Three scoring: the first three trips through the deck are free, then 20 points each.
+- Your choice is remembered for next time.
+
 # RipscoutBBS 2.36.2
 
 ## Android: the telnet port stays where you put it
