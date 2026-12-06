@@ -53,24 +53,88 @@ sign up in RIP first, the theme pack chooser appears once after your first login
 
 ### Theme packs
 A theme pack is the look a board is dressed in. Every pack has **exactly the same menus, games and features**.
-Only these change:
+Only these change: the **welcome screen** (its picture, colors and animation), the **welcome tune**, the name
+of the **games room** and the **newsmap** on the menu, the **default news**, and the name of the **first file
+library** on a new board.
 
-| | Generic (recommended) | BMX |
-|---|---|---|
-| Welcome screen | A turning globe in a ring of chasing lights, mountains, neon grid | A neon 1980s BMX race bike with spinning mag wheels, dirt-jump hills, a rider |
-| Welcome tune | Its own riff | A BMX riff |
-| Games room on the menu | **Games** (joystick icon) | **BMX Games** (bike icon) |
-| Newsmap on the menu | **Newsmap**: technology and retro-computing news | **BMX Newsmap**: BMX news |
-| First file library | Pictures & Videos | BMX Videos & Pictures |
+There are **35 packs built in**:
 
-Both welcome screens show **your board's name** as the big title and "Powered by RipScout BBS software".
+| Pack | What it is |
+|---|---|
+| **Generic** (recommended) | A turning globe in a ring of chasing lights over a neon grid; technology and retro-computing news |
+| **BMX** | A neon 1980s BMX race bike with spinning mag wheels; BMX news |
+| 33 topic packs | Anime & Manga, Cage Fighting, Arcade, Video Games, Networking, Trains, Ham Radio, Foodie, Home Improvement, Beer, Books, Wine, Car Racing, Road Biking, Motorcycles, Cars, Dogs, Politics, Military, Paintball, Chess Club, Astronomy Club, Photography Club, Music, Movies, Fishing, Camping & Outdoors, Gardening, Science Fiction, Tabletop & Fantasy, Sports, Retro Computing and Coffee Shop |
 
-**Switching packs** is live: in the Control Panel's **Settings** tab (click a pack), or in RIP under
-**Sysop Admin > Board Settings > Theme pack** (with a Preview button for each). Callers see it on their next
-screen. Menu items and the first file library that still have the old pack's names are renamed to the new
-pack's; anything you renamed yourself is left alone. The news feeds follow the pack unless you've set your own.
+Each topic pack has its own original welcome picture, color scheme, animation, tune, menu names and news on
+its subject. All the pictures are original art drawn from simple shapes: no logos or characters from any
+company, league, show or game. Every welcome screen shows **your board's name** as the big title and "Powered
+by RipScout BBS software".
+
+**Switching packs** is live: in the Control Panel's **Settings** tab (click a pack's picture), or in RIP under
+**Sysop Admin > Board Settings > Theme Pack**, a list with **Use** and **Preview** for each. Callers see it on
+their next screen. Menu items and the first file library that still have the old pack's names are renamed to
+the new pack's; anything you renamed yourself is left alone. The news feeds follow the pack unless you've set
+your own.
 
 Boards made before theme packs existed (2.1 and older) keep the BMX look automatically.
+
+### Making your own theme pack (the Theme Pack Maker)
+You can make your own packs, with no programming: **Control Panel > Settings > Make your own theme pack**.
+
+1. **Start from** any pack, or *A blank sky*, and press **Make a new pack**. The original is never changed.
+   For every pack except Generic and BMX the welcome picture is copied too, as shapes you can change.
+2. The maker opens with the **welcome screen on the left**, moving the way callers will see it, and the pack's
+   settings on the right.
+3. Press **Save pack**. The pack is added to your list; you are asked whether to switch the board to it now.
+
+**Drawing the picture**
+
+| Tool | What it does |
+|---|---|
+| Move | Press a shape to pick it, drag to move it, drag the small white square at its corner to resize it. Arrow keys nudge it one dot; Delete removes it |
+| Box, Oval, Ring, Line | Press and drag in the sky |
+| Shape | Click each corner of a filled shape (a roof, a mountain, anything), then double-click or press **Finish shape**. Up to 40 corners |
+| Star | Press where the middle goes and drag outward |
+| Words | Click where small letters should start and type them (up to 40 characters) |
+| Undo | Takes back the last change (60 steps; Ctrl+Z too) |
+
+- **Draw with:** the color for new shapes; click one while a shape is picked to recolor it. Black, white and
+  two grays are fixed. **A, B, C** are your three steady picture colors. **X, Y, Z** are the three *lights*:
+  they trade colors a few times a second, so anything drawn in them flashes or twinkles.
+- **Shapes, back to front:** every shape in the picture. The arrows move one behind or in front of the others,
+  the double square copies it, the X deletes it. A picture can have up to 200 shapes.
+- The dashed box marks the middle of the screen, where a picture looks best. You can draw anywhere in the
+  sky; the board's name is always drawn on top, and nothing can cover the floor.
+
+**The pack's settings**
+
+| Setting | What it is |
+|---|---|
+| Pack name, Description, Made by | What sysops see in the list of packs |
+| Colors | Sky, haze at the horizon, the three floor colors, the two title-glow colors, picture colors A B C and lights X Y Z. Click one to choose from the 64 colors every RIP terminal can show |
+| Games room, News page | What those are called on the menus of a board wearing the pack |
+| The news is about, First file library, Its description | Words used in messages, and the first file library on a brand-new board |
+| News to show | One per line, up to 8. Ordinary words are a news search; a line starting with `http` is a feed link read directly. Empty = the Generic pack's news |
+| Topic 1-4 | The newsmap's colored groups: a name, then the headline words (separated by commas) that put a story in it |
+| Welcome tune | One of the built-in tunes, or your own in ANSI music (hover over the box for how to write it). **Play** lets you hear it |
+
+**Your packs** are listed first, marked **YOURS**, each with three buttons:
+- **Edit** opens it in the maker again. If the board is wearing it, callers see your changes on their next
+  screen after you save.
+- **Share** gives the pack to another RipScout sysop, as a small **`.rstheme` file** or as a **pack code** (one
+  line of text starting with `RSTP1-`) to paste in an email or a message.
+- **Delete** removes it. A board wearing it goes back to Generic.
+
+**Import a pack** adds a pack someone shared: choose their file or paste their code. It is added as a new
+pack and never replaces one of yours, and the board keeps wearing its current pack until you switch.
+
+Good to know:
+- A pack holds **only colors, words and shapes, never a program**, and the board checks and trims every value
+  before using it, so a pack from a stranger can only change how the welcome screen looks.
+- Packs are kept in the `themes` folder of the data folder (one file per pack) and are **included in backups**.
+- On the **Android app**, sharing and importing use the pack code (copy and paste) rather than a file.
+- Your packs also appear in RIP under Sysop Admin > Board Settings > Theme Pack, marked *(custom)*. Packs are
+  made and edited in the Control Panel only.
 
 ### The Control Panel
 The Control Panel is a window on the server PC (it uses Microsoft Edge's app mode, so it has no browser bars).
@@ -79,7 +143,7 @@ nobody else, on the network or on this PC, can use it. Hover over anything for a
 
 | Tab | What it does |
 |---|---|
-| Dashboard | Callers online (with Page and Disconnect), broadcast to everyone, calls today and in total, members, messages, uptime, a 14-day calls chart, and the addresses callers can use |
+| Dashboard | Callers online (with Page and Disconnect), broadcast to everyone, calls today and in total, members, messages, uptime, **disk used** (the whole data folder, split into file libraries, backups and everything else, with the free room left on the disk; counted again every minute), a 14-day calls chart, and the addresses callers can use |
 | Users | Search accounts, change security levels, lock or unlock, set passwords (temporary or permanent, see below), reset two-factor (2FA), remove avatar pictures, delete |
 | Settings | Every board setting (including the finger port), System News and Board Rules. Saving applies them live |
 | Files | The File Libraries: drag files from Windows onto the box to add them, write descriptions, delete, make new libraries, scan folders |
@@ -218,10 +282,10 @@ in the one you clicked: Tab between them, then Save.
 | New user level | Click to cycle New User / Validated / Trusted |
 | Allow new signups | When OFF, the welcome screen shows "Signups Closed" |
 | Require email at signup | When OFF, email is optional |
-| Two-factor sign-in | Who must use an authenticator app (Optional / Required for sysops / Required for everyone), and the name callers see for this board in the app (blank = the BBS name; changes apply to new setups only) |
+| Two-factor sign-in | **Off until you choose the Authenticator name** (the name callers see for this board in their app). Then: who must use an authenticator app (Optional / Required for sysops / Required for everyone). See *Two-factor sign-in* below |
 | Menu button lettering | How the words on menu buttons are drawn: **Crisp** (the sharp screen font, easiest to read, the default) or **Classic** (thin drawn letters with a shadow, the look before 2.7.0). Control Panel > Settings; live |
 | Finger server port | 79 is standard; 0 turns finger off. See *Finger* below |
-| Theme pack | How the board looks: Generic or BMX, with a preview of each. See *Theme packs* above |
+| Theme pack | How the board looks: one of 35 built-in packs or one you made, with a preview of each. See *Theme packs* above |
 
 ### Limits & timing (Control Panel > Settings)
 Keep times, space limits and quotas, so nobody can fill up the board or the PC. Leave a box blank for the
@@ -553,6 +617,14 @@ from the first visit after version 1.9.0.
 Any caller can protect their account with a second step at login: a 6-digit code from an authenticator app on
 their phone. Google Authenticator is free; Microsoft Authenticator, Authy, 1Password and the like work too.
 
+**Switching it on for the board:** two-factor is **off for the whole board until you choose the Authenticator
+name**: Control Panel > Settings > **Authenticator name**, or Board Settings > **Two-factor sign-in** > **Change
+Name** in RIP. That name is what members see for your board in their authenticator app (for example "Retro Hub
+BBS"), and it is stored on their phones, so nobody is enrolled before you have picked it. Until then
+two-factor is not offered at signup or in Your Settings, the "Who must use it" choice is grayed out, and
+nothing is enforced. Saving a name switches it on at once, with no restart. (Members who had already set it
+up before version 2.32 keep using it as before.)
+
 **At signup:** the last step of New User Signup offers it right away (the QR code below), with **Skip for
 now**. Members who skip can turn it on later.
 
@@ -584,10 +656,8 @@ Sysop Admin > Users and press **Reset 2FA**, or press **Reset 2FA** next to them
 tab. Their next login needs only the password, and they can set up a new phone. Make sure it is really them
 first (the log records every reset).
 
-**The name in the app:** Board Settings > **Two-factor sign-in** > **Change Name** (or the Control Panel's
-Settings tab) sets what
-the board is called in callers' authenticator apps, e.g. "Retro Hub BBS". Blank means the BBS name. Phones that
-are already set up keep the name they were given.
+**Changing the name later:** the same setting. Phones that are already set up keep the name they were given;
+new setups get the new one. Clearing the name switches two-factor offers and enforcement off again.
 
 The secret key behind each caller's codes is kept in `users.json`, so protect your backups of the data folder
 like you would a password list. Backup codes are stored only as salted hashes.
@@ -1481,6 +1551,7 @@ with **Save a copy**.
 | `pages\` | Display files for menu and file pages (.RIP, .ANS, .TXT) |
 | `files.json`, `files\` | The File Libraries list and the files themselves (one folder per library) |
 | `mail.json` | Email between members |
+| `themes\` | Theme packs you made or imported with the Theme Pack Maker (one `.rstheme` file each) |
 | `audit.log` | The audit trail (one entry per line; `audit-old.log` holds older ones) |
 | `usenet\seen.json` | Usenet: Message-IDs already filed (duplicate check) |
 | `ftn\` | Echomail: `outbound` (packets waiting to go), `inbound` (just received), `bad` (files that were not mail), `seen.json` (duplicate check) |
