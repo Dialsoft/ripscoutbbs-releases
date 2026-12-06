@@ -1,3 +1,24 @@
+# RipscoutBBS 2.34.0
+
+## Theme Pack Maker: make your own theme packs
+- **Control Panel > Settings > Make your own theme pack.** Start from any pack (or a blank sky), then change
+  its name, colors, menu words, news, welcome tune and welcome picture. No programming.
+- **Draw the welcome picture** with Box, Oval, Ring, Line, Shape, Star and Words tools. Move, resize,
+  recolor, copy and reorder shapes, with Undo. The preview is the welcome screen itself, animated the way
+  callers will see it.
+- **Every built-in topic picture is an editable starting point**: open Trains, Arcade, Dogs or any of the
+  others and its picture comes apart into shapes you can change.
+- **Colors**: sky, haze, the three floor colors, the title glow, three picture colors and three flashing
+  "light" colors, each picked from the 64 colors every RIP terminal can show.
+- **Share**: each pack you make has Edit, Share and Delete buttons. Share gives a small `.rstheme` file or a
+  pack code (one line of text starting with `RSTP1-`). **Import a pack** takes either one.
+- A pack holds only colors, words and shapes, never a program, and the board checks every value before
+  using it. An imported pack is added as a new pack and never replaces one of yours.
+- Live as always: a saved pack is in the list at once (also in Sysop Admin > Theme Pack), and editing the
+  pack the board is wearing changes what callers see on their next screen. Packs are kept in the board's
+  `themes` folder and are included in backups.
+- On the Android app, sharing and importing use the pack code (copy and paste).
+
 # RipscoutBBS 2.33.0
 
 ## 33 new theme packs (35 in all)
