@@ -1,3 +1,16 @@
+# RipscoutBBS 2.33.0
+
+## 33 new theme packs (35 in all)
+- Each has its own original welcome picture, color scheme, animation, tune, menu names and default news:
+  Anime & Manga, Cage Fighting, Arcade, Video Games, Networking, Trains, Ham Radio, Foodie, Home
+  Improvement, Beer, Books, Wine, Car Racing, Road Biking, Motorcycles, Cars, Dogs, Politics, Military,
+  Paintball, Chess Club, Astronomy Club, Photography Club, Music, Movies, Fishing, Camping & Outdoors,
+  Gardening, Science Fiction, Tabletop & Fantasy, Sports, Retro Computing and Coffee Shop.
+- Pick one in the Control Panel (Settings > Theme pack) or Sysop Admin > Board Settings > Theme Pack, which
+  is now a list with Use and Preview. Switching is live.
+- All the pictures are original, drawn from simple shapes: no logos or characters from any company, league,
+  show or game.
+
 # RipscoutBBS 2.32.0
 
 ## The RipScout Network
