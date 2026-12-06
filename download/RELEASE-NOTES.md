@@ -1,3 +1,12 @@
+# RipscoutBBS 2.36.2
+
+## Android: the telnet port stays where you put it
+- Fixed: a telnet port saved in the Control Panel (for example 4000) went back to the app's old number (2323)
+  the next time the board started. The app was handing the board its own saved port on every start.
+- There is now one port. Set it in the Control Panel (live) or in the box on the app's first screen; each
+  shows what the other saved.
+- The app's port box now saves as you type. Before, a number typed just before pressing Start could be lost.
+
 # RipscoutBBS 2.36.1
 
 - Fixed: in the Easy QWK network setup card, the Network box ran over the Status column.
