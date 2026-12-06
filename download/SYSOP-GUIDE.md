@@ -211,7 +211,7 @@ Telnet port, Max nodes, Idle timeout and Finger server port) open together in on
 in the one you clicked: Tab between them, then Save.
 | Setting | Notes |
 |---|---|
-| BBS name, Sysop name, Tagline, Location | Shown on the screens. The tagline appears on the welcome screen |
+| BBS name, Sysop name, Tagline, Location | Shown on the screens. The tagline (up to 60 characters since 2.30.6) appears on the welcome screen; a very wide one is drawn in a smaller typeface so it is never cut off |
 | Telnet port | The board switches to the new port within a second, and callers already online stay connected. Update your firewall and router to match |
 | Max nodes | How many callers at once (1-250) |
 | Idle timeout | Minutes of no typing before a caller is hung up |
@@ -647,6 +647,11 @@ terminals: start a Zmodem upload; in DialComm that is Transfer > Send File, Ctrl
 ## 12. Games
 
 From the main menu, **Games** (**BMX Games** with the BMX pack) offers ten games played right in the terminal (Ripscout Realms, game 0, is described under Classic Doors):
+
+The games room shows four wide tiles a row (three rows, room for twelve games). Each tile has the game's
+picture and key, its full name, and one line underneath: the best score so far, or how to play if nobody
+has played yet. (2.28 to 2.30.6 squeezed six narrow tiles into a row and text overlapped; 2.30.7 put it back.)
+
 - **Dirt Jumper** (side-scroller): SPACE or Up jumps. The rider pedals, pitches nose-up going up and nose-down
   coming down, and squashes with a puff of dirt on landing. Tricks in the air: **T** (or Down) Tabletop 100,
   **H** No-Hander 100, **C** Can-Can 125, **S** Superman 150, **X** 360 250, **B** Backflip 300. Each takes a
@@ -686,7 +691,7 @@ From the main menu, **Games** (**BMX Games** with the BMX pack) offers ten games
   apple adds a segment and scores 10 x the level; every 5 apples is a new level and the snake speeds up. A
   gold star shows up now and then for a few seconds (it blinks before it goes) and is worth 50 x the level.
   Hitting the wall or your own tail ends the game. P pauses.
-- **Line Lasso** (game **B** in the games room): claim the screen with lines. Your marker runs along the
+- **Line Lasso** (game **A** in the games room): claim the screen with lines. Your marker runs along the
   edges. Hold **Space** and steer with the arrows to cut a line into the open space. When the line reaches an
   edge again, the side without the **Whirl** fills in and is yours. Claim the target (75% by default) to
   clear the level; each percent over it is a bonus. Press **Z** for Slow mode: you draw at half speed, but
@@ -1043,14 +1048,26 @@ working. Cell (mobile data) networks almost always block callers coming in, so r
 **Things that are different on a phone:**
 - **The telnet port** is set on the app's screen and must be 1024 or higher (Android doesn't let apps use
   port 23). After changing it, tap Stop and Start.
-- **Updates (2.30.2 and newer):** each time you open the RipscoutBBS app it checks for a new version; when
-  there is one, the button reads **Update to version X**. Tap it: Chrome downloads the new version - tap the
-  download (or its notification), then **Install**. Your board and its data stay, and if the board was
-  running it starts again by itself after the update. The Control Panel's Check for updates also tells you
-  when a phone update is waiting. (2.30.1 tried to install updates by itself, and Google Play Protect warned
-  that it was a "harmful app" because of that ability. 2.30.2 leaves the installing to Chrome; skip 2.30.1.)
-- **Turning the phone:** the app's screen and the Control Panel turn with the phone (when the phone's
-  auto-rotate is on). The Control Panel refits itself to the new width after each turn; pinch to zoom in.
+- **Updates:** Android never installs an update by itself, but the app finds it and fetches it. Each time you
+  open the RipscoutBBS app it checks for a new version (the **Check for updates** button answers with a
+  message either way); when there is one, the button reads **Update to version X**. In the Control Panel,
+  the **Updates** tab does the same: **Check now**, then the red **Download version X to this phone**
+  button. Either button opens the download in the phone's browser; when it finishes tap **Open** (or the
+  download), then **Install**. Your board and its data stay, and if the board was running it starts again
+  by itself after the update. (2.30.1 tried to install updates by itself, and Google Play Protect warned
+  that it was a "harmful app" because of that ability; skip 2.30.1.)
+- **Turning the phone (2.30.4):** the **Screen** button on the app's screen chooses how the app and the
+  Control Panel turn. Each tap steps to the next choice and takes effect at once: *turns whenever you turn
+  the phone* (the default; works even with the phone's Auto rotate switch off), *always upright*, *always
+  sideways*, or *follows the phone's auto-rotate switch*.
+- **The Control Panel's phone layout (2.30.5):** on a phone (or any window narrower than about 900 pixels)
+  the Control Panel lays itself out for the screen instead of shrinking the PC page: everything stacks in
+  one column, the tab bar slides sideways, wide tables slide inside their card, and buttons and boxes are
+  finger-sized. It works upright and sideways, and pinch to zoom still works.
+- **Screen edges (2.30.4):** both screens stay clear of the status bar, camera cutout and navigation bar on
+  newer Android versions, which draw apps edge to edge.
+- **The clock (2.30.7):** the board uses the phone's time zone for the status bar clock, message dates and
+  logs. (Before 2.30.7 the phone version ran on UTC.)
 - **Files:** the board's data folder is in the phone's storage under
   `Android/data/com.dialsoft.ripscoutbbs/files/bbsdata`. You can reach it from a PC over USB, for example to
   put display files in its **pages** folder.
