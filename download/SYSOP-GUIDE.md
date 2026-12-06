@@ -1323,6 +1323,76 @@ with a phone camera to open the full article.
 - A feed that fails is skipped and logged in the console, and the rest still show. The status line under the
   map says how many feeds answered.
 
+## The RipScout Network
+
+Since 2.32.0 boards can join a network in which **every board passes messages along**. There is no hub. Boards
+go up and down all the time; the network keeps working around them.
+
+What callers get:
+
+- **One shared Teleconference.** Callers on every board on the network see each other in the room list and
+  talk together, channel by channel. Someone on another board shows as *station#line*, for example `473#2`.
+- **Private messages between boards.** In Teleconference, `/473#2 hello` sends a private message to line 2
+  on station 473, exactly like a private message to someone on your own board.
+- **Mail between boards.** In Write a Letter, address it to **name@BOARDTAG** (for example `carol@PINEBBS`).
+  If that board is down the letter is held by the boards that are up and delivered when it returns. After
+  *Hold mail for* days it is given up on and the writer gets a note.
+
+### Joining (Control Panel > Networks > RipScout Network)
+
+| Button | What it does |
+|---|---|
+| **Join the RipScout Network** | Joins RipScoutNet, the open public network. One click |
+| **Join with an invite code** | Joins a private network: paste the code (it starts `RSN1-`) another sysop sent you |
+| **Start a private network** | Makes a network of your own. You then get an invite code to send to the other sysops |
+
+Nothing else to set up. Other boards call in on the **same telnet port your callers use**, so if callers can
+reach your board, so can the network. There is no extra port to forward and no passwords to trade.
+
+A board that nobody can call into (a phone on Wi-Fi with no port forward, for example) can still join: it
+connects outward and gets everything. Other boards just cannot route *through* it, so a network needs at
+least a few boards that are reachable from the internet.
+
+### The card once you have joined
+
+- **Boards heard from**: every board on the network right now, how it is reached (*directly*, or *passed along
+  by N boards*) and who is online there.
+- **This board's tag**: your board's short name on the network (3-12 letters and digits). It is the part after
+  the @ in mail addresses. It must differ from every other board's tag; the first board to use a tag keeps
+  it, and the card warns you if yours clashes. A new board's tag is made from its name when it joins.
+- **Max connections** (4): how many boards yours stays connected to. More connections means more ways around
+  a board that goes down.
+- **Hold mail for (days)** (14): how long a letter to a board that is down is kept and retried.
+- **Flood limit (a minute)** (300): the most messages a minute accepted from any one board; the rest are
+  neither shown nor passed along.
+- **Invite another board**: the code to send another sysop. On a private network, share it like a password.
+- **Blocked boards**: tags to ignore. Nothing from a blocked board is shown here or passed along by your
+  board, and it cannot connect to you.
+- **Leave the network**: stops it. You can join again at any time.
+
+All of it is live.
+
+### Good to know
+
+- **Station numbers.** Each board shows up on the others under its station number. If you have not set one
+  (Sysop Admin > Chat Links), the board works one out for itself (100-999). Set your own there if you like.
+- **The public network is open.** Anyone running RipscoutBBS can join RipScoutNet. Your tools are the block
+  list and the flood limit. For a closed group, start a private network instead.
+- **Chat is live only.** A board that was down misses the conversation it was down for. Mail waits.
+- **Hand-made Chat Links still work** and join in: a board linked the old way passes messages along too.
+- The network's own records (your board's signing key, addresses of other boards, mail being held) are in
+  **network.json** in the data folder, and are included in backups.
+
+The technical details are in **NETWORK-TECHNICAL-GUIDE.md**, next to this guide in the download.
+
+### Chat colors
+
+Members choose their own Teleconference colors in **Your Settings > Chat Colors**: the color of their own
+lines (as everyone on the board sees them), the color of private messages, and optionally one color for
+everybody else's lines. A preview shows the result and each click takes effect at once. **Settings >
+Members choose chat colors** in the Control Panel switches this off for the whole board (everyone then gets
+the automatic color for their name; their choices are kept for when you switch it back on).
+
 ## Backup, restore and moving a board
 
 The Control Panel's **Backup** tab (2.31.0) packs the whole board into one file and puts it back, on this

@@ -1,0 +1,4 @@
+# RipScoutNet starter list: boards on the public RipScout Network that are known to answer.
+# One address per line, host:port (the board's telnet port). A new board reads this to find its first
+# connections; after that boards learn of each other by themselves.
+ripscoutbbs.com:23

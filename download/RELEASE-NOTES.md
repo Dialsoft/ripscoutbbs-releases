@@ -1,3 +1,29 @@
+# RipscoutBBS 2.32.0
+
+## The RipScout Network
+- Boards can join a network in which **every board passes messages along**. No hub: when a board goes down
+  the others route around it.
+- **One click to join** (Control Panel > Networks): the open public network, a private network by invite
+  code, or start your own. No passwords to trade and no extra port: boards call in on the telnet port.
+- Callers get **one shared Teleconference**, **private messages between boards**, and **mail to
+  member@BOARD**. Mail to a board that is down is held and delivered when it returns (14 days by default).
+- Each board signs its messages, so a board in the middle cannot forge them. Block list and flood limit
+  for the sysop. Max connections, mail hold time and flood limit are settings, all live.
+- New **NETWORK-TECHNICAL-GUIDE.md** explains exactly how it works.
+
+## Chat colors
+- Members pick their own Teleconference colors in **Your Settings > Chat Colors**. The sysop can switch
+  this off for the board in Settings.
+
+## Also new
+- **Disk used** on the Dashboard: the whole data folder, split into file libraries, backups and the rest,
+  with the free room left on the disk.
+- **Two-factor sign-in stays off until you choose the Authenticator name.** Nobody is enrolled under a name
+  you did not pick. Members who already use two-factor are not affected.
+- **Backups restore across Windows and Android** more robustly: file names one system allows and the other
+  does not are adjusted instead of skipped.
+- Boards without a station number now work one out for themselves, so linked boards do not all show as 1.
+
 # RipscoutBBS 2.31.0
 
 ## Backup, restore and moving a board
