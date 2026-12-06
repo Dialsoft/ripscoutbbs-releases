@@ -787,10 +787,15 @@ has played yet. (2.28 to 2.30.6 squeezed six narrow tiles into a row and text ov
 ## RIP Art Gallery
 
 **RIP Showcase > Art Gallery** shows full-screen RIPscrip pictures:
-- **Three built-in, animated pieces** drawn by RipScout: *Neon Skyline* (windows switch on and off, a
+- **Eight built-in, animated pieces** drawn by RipScout: *Neon Skyline* (windows switch on and off, a
   flickering neon sign, shimmering water), *Ocean Sunset* (a striped sun, glittering sea, palm trees) and
   *Aurora* (northern lights rippling over mountains and a lake). The motion is palette cycling, a few dozen
   bytes per frame.
+  The other five are two portraits of invented characters, *Night Caller* (a caller in headphones with a
+  screen of text scrolling in her glasses) and *Chrome Operator* (a robot with a running scanner light), and
+  three screens in the style of the 1990s demo scene: *Copper Dreams* (copper bars, chrome lettering, a
+  checkered floor rolling under a chrome ball), *Tunnel Vision* (a twisting tunnel) and *Wire Peaks* (a
+  wireframe valley under a striped sun). All original art; nobody real and no characters from anywhere.
 - **Every .RIP file in your file libraries** that the caller may download. To add art, upload .RIP files to a
   library (for example RIPscrip Art & Icons), or copy them into its folder and use Scan Folders. Title, artist
   and group come from the file's SAUCE record (the info block 1990s art tools added), otherwise from the file
@@ -1462,6 +1467,59 @@ lines (as everyone on the board sees them), the color of private messages, and o
 everybody else's lines. A preview shows the result and each click takes effect at once. **Settings >
 Members choose chat colors** in the Control Panel switches this off for the whole board (everyone then gets
 the automatic color for their name; their choices are kept for when you switch it back on).
+
+## MRC Chat (chat with other kinds of BBS)
+
+MRC (Multi Relay Chat) is a live chat network of the BBS world. Unlike the RipScout Network above, which only
+RipScout boards speak, MRC is used by many kinds of BBS software (Mystic, Synchronet, ENiGMA and others). Switch
+it on and your callers can chat with the people on those boards, so even a brand-new board has someone to
+talk to.
+
+**Switching it on:** Control Panel > **Networks** > **MRC Chat** > tick **MRC Chat is on**. That is all:
+- The board makes **one outgoing connection** to the MRC hub. There is nothing to forward on your router and
+  no account to sign up for.
+- The first time, an **MRC Chat** button is added to the Main Menu, right after Teleconference. Move, rename
+  or remove it in the Menu Tree tab like any other button (its module is *MRC Chat*).
+- The card shows whether the board is connected, how many of your callers are in MRC, and the hub's count of
+  BBSes, people and rooms. If the board cannot connect, the reason is shown in red and it keeps trying.
+- Untick the box and the board disconnects. Live both ways; no restart.
+
+**For callers,** MRC Chat looks like Teleconference: the conversation on the left, who is in the room on the
+right, a box to type in. They appear on MRC under their member name with underscores for spaces (MRC names
+cannot have spaces), from your board's name. Lines longer than MRC allows (140 characters) are sent in pieces.
+
+| Caller types | What it does |
+|---|---|
+| (any text) | Says it in the room |
+| `/join room` | Goes to another room (`lobby` is where most people are) |
+| `/rooms` | Lists the rooms |
+| `/who` | Who is on MRC, on every BBS |
+| `/msg name text` | A private message |
+| `/me waves` | An action |
+| `/topic text` | Sets the room's topic |
+| `/motd`, `/bbses` | The hub's message of the day; the BBSes on MRC now |
+| `/?` | This list |
+| `/q` | Leaves MRC Chat |
+
+Any other `/command` is passed to the hub as it is, so the hub's own commands work too.
+
+**Settings** (the card's *Settings* fold; most sysops never need them):
+
+| Setting | What it is |
+|---|---|
+| Your board on MRC | Your BBS name with underscores. Change the BBS name in Settings and the board reconnects under the new name |
+| Starting room | Where callers start (`lobby`) |
+| Description, Website | What MRC's list of BBSes says about your board. Blank description = your tagline. Your telnet address there comes from *Public host name* in Settings |
+| Hub address, Hub port | The MRC hub (`mrc.bottomlessabyss.net`, port 5001 encrypted or 5000 plain). Change only if the MRC network announces a new one |
+| Encrypted connection | On by default. Turn it off only if the card says the hub's certificate could not be checked |
+
+Good to know:
+- MRC is run by volunteers, and its hub has its own rules and moderators. What your callers say there is
+  seen on every BBS on MRC.
+- Text from MRC is shown as plain text: color codes and anything that is not an ordinary character are
+  removed before a line reaches a caller's screen.
+- The board's chat flood limit (Settings > Limits & timing) applies to MRC too.
+- MRC and Teleconference are separate rooms: Teleconference (and the RipScout Network) is your board's own.
 
 ## Backup, restore and moving a board
 

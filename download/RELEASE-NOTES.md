@@ -1,3 +1,31 @@
+# RipscoutBBS 2.35.0
+
+## MRC Chat: live chat with other kinds of BBS
+- **Control Panel > Networks > MRC Chat > tick "MRC Chat is on".** MRC (Multi Relay Chat) is a chat network
+  used by Mystic, Synchronet, ENiGMA and other BBS software, so your callers can talk with people on those
+  boards.
+- One outgoing connection to the MRC hub: **nothing to forward on the router, no account to sign up for**.
+- An **MRC Chat** button is added to the Main Menu the first time (move or rename it in the Menu Tree tab).
+- For callers it works like Teleconference: the conversation, who is in the room, a box to type in.
+  `/join room`, `/rooms`, `/who`, `/msg name text`, `/me`, `/topic`, `/?` for the list.
+- The card shows the connection, your callers in MRC, and the hub's count of BBSes, people and rooms. Hub
+  address, port, encryption, starting room and your board's description are under Settings. All live.
+- Text from MRC is shown as plain text: color codes and control characters are removed before a line
+  reaches a caller's screen.
+
+## Five new pieces in the RIP Art Gallery (eight built in now)
+- Two portraits of invented characters: **Night Caller** (a caller in headphones, a screen of text scrolling
+  in her glasses) and **Chrome Operator** (a robot with a running scanner light).
+- Three demo-scene style screens: **Copper Dreams** (copper bars, chrome lettering, a checkered floor
+  rolling under a chrome ball), **Tunnel Vision** (a twisting tunnel) and **Wire Peaks** (a wireframe valley
+  under a striped sun).
+- All original art drawn from lines and filled shapes, animated by palette cycling. RIP Showcase > Art Gallery.
+
+## Guide and videos
+- The Sysop Guide now covers the 35 theme packs, the Theme Pack Maker, MRC Chat, disk usage on the
+  Dashboard and the two-factor name rule.
+- New videos: Theme Pack Maker how-to, and a new showcase and setup guide in place of the old explainer.
+
 # RipscoutBBS 2.34.0
 
 ## Theme Pack Maker: make your own theme packs
