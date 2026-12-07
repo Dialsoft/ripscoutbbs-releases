@@ -1,3 +1,16 @@
+# RipscoutBBS 2.38.2
+
+- **Email address book: names are suggested as you type.** In Write a Letter, start typing in the To box
+  and a list of matching members drops down under it (up to six, with where each is from). It updates on
+  every key. Names that start with what you typed come first, then names where a later word starts with
+  it, then names that contain it; the most recently active members rank higher. Down and Up arrows move
+  through the list, Tab or Enter takes the highlighted name (or the best match), Esc closes the list, and
+  with a mouse you can click a name. On a networked board it also offers people who are online on other
+  boards (name@BOARD) and finishes a board name after you type "@". Locked accounts are not offered.
+- **Chinfighter fixed.** The hero could not leave the first screen: he was stopped just short of the right
+  edge, so the next screen never appeared. He was also taller than one block, so he could not walk through
+  one-block gaps. Screens now flip at the edge and he is drawn smaller so he fits.
+
 # RipscoutBBS 2.38.1
 
 - **The welcome screen shows the version and build date**, small in the bottom corner (for example
