@@ -143,7 +143,7 @@ nobody else, on the network or on this PC, can use it. Hover over anything for a
 
 | Tab | What it does |
 |---|---|
-| Dashboard | Callers online (with Page and Disconnect), broadcast to everyone, calls today and in total, members, messages, uptime, **disk used** (the whole data folder, split into file libraries, backups and everything else, with the free room left on the disk; counted again every minute), a 14-day calls chart, and the addresses callers can use |
+| Dashboard | Callers online (with Page and Disconnect), broadcast to everyone, calls today and in total, members, messages, uptime, **disk used** (the whole data folder, split into file libraries, backups and everything else, with the free room left on the disk; counted again every minute), a 14-day calls chart, the addresses callers can use, and an **error report** card when a caller's session has hit an error (see *Version and error reports*) |
 | Users | Search accounts, change security levels, lock or unlock, set passwords (temporary or permanent, see below), reset two-factor (2FA), remove avatar pictures, delete |
 | Settings | Every board setting (including the finger port), System News and Board Rules. Saving applies them live |
 | Files | The File Libraries: drag files from Windows onto the box to add them, write descriptions, delete, make new libraries, scan folders |
@@ -716,7 +716,7 @@ terminals: start a Zmodem upload; in DialComm that is Transfer > Send File, Ctrl
 
 ## 12. Games
 
-From the main menu, **Games** (**BMX Games** with the BMX pack) offers ten games played right in the terminal (Ripscout Realms, game 0, is described under Classic Doors):
+From the main menu, **Games** (**BMX Games** with the BMX pack) offers eleven games played right in the terminal (Ripscout Realms, game 0, is described under Classic Doors):
 
 The games room shows four wide tiles a row (three rows, room for twelve games). Each tile has the game's
 picture and key, its full name, and one line underneath: the best score so far, or how to play if nobody
@@ -747,10 +747,25 @@ has played yet. (2.28 to 2.30.6 squeezed six narrow tiles into a row and text ov
   - **Run**: solve word after word. Each word scores 100 per unused guess, plus 100. The first miss ends the run.
   - **Duel**: pick a caller who is online. They get a notification ("Marc challenges you to Word Wheelie!") and
     click it to play the same word. When both have played, both get a notification saying who won.
-- **Solitaire** (Klondike, draw one): drag a card where it goes, or click a card, then click where it goes. In DialComm 1.9.6 or newer the card follows the mouse as a see-through ghost and the pile under it turns gray. Click a card twice to send it to
+- **Solitaire** (Klondike, Draw One or Draw Three): drag a card where it goes, or click a card, then click where it goes. In DialComm 1.9.6 or newer the card follows the mouse as a see-through ghost and the pile under it turns gray. Click a card twice to send it to
   its foundation. Click the deck to turn a card (or turn the pile back over). D draws, U undoes, A sends
   everything it can to the foundations, N deals again. Classic scoring, plus a time bonus when you win, and the
   bouncing-cards victory lap.
+  - **Draw Three (2.37.0):** press **T** (or click **Turn 3**) to switch to the version that turns three
+    cards at a time, fanned out on top so you can see all three, with only the top one playable. T again
+    (the button now reads **Turn 1**) goes back. Switching deals a new game, and the board remembers each
+    member's choice. In Draw Three the first three trips through the deck are free and each one after that
+    costs 20 points; in Draw One turning the pile back over costs 100.
+- **Chinfighter** (run and jump, key **B** in the games room; 2.37.0): the BBS edition of Angry Arcades'
+  arcade game. Four levels (the Boardwalk, the Rooftops, the Factory and the Gym), each three screens wide,
+  then the boss, Coach Grumble, then around again, faster. Nothing scrolls: walk off the right edge of a
+  screen and the next one appears. **Left/Right** run, **Space** or **Up** jumps, **X** or **Enter** is the
+  chin strike that knocks out whatever is right in front of you, and **Down** in the air is a ground pound.
+  Stomp on enemies or strike them; Spikers hurt to stomp (strike them) and Clankers' shields stop a strike
+  from the front (stomp them). Hit a prize block from below, or pound it, for five coins; fifty coins is an
+  extra life. You start with three lives, and each level has a clock. Q or Esc quits. Hold-to-run needs
+  DialComm 1.9.21 or newer; in other terminals each press runs a short way. (Before 2.38.2 the hero could
+  not get off the first screen.)
 - **Sea Wolf** (periscope shooter, after Midway's 1976 arcade game): you look through a submarine periscope.
   Freighters, destroyers and fast PT boats cross in three lanes. Left/Right or A/D aims and SPACE fires a
   torpedo, which runs up the screen trailing bubbles, so aim ahead of the ship. You have five torpedoes, then a
@@ -783,6 +798,57 @@ has played yet. (2.28 to 2.30.6 squeezed six narrow tiles into a row and text ov
   stutter. Other terminals still work, using ordinary key presses.
 - Each game keeps a top-10 high score table, shown on the games screen (five tiles a row). Q or Esc quits a game (Esc in
   Word Wheelie and Solitaire, where Q is a letter or a key you might want).
+
+## Screen effects (transitions and zooming windows)
+
+Since 2.38.0 the board changes from one screen to the next with an effect instead of repainting in front of
+the caller, and pop-up windows zoom open. All of it is standard RIPscrip 1.54: no extensions, so any RIP
+terminal shows it, not only DialComm.
+
+**How it works.** The new screen is sent with every color set to black, so it is painted unseen. Then its
+colors are switched on. The old screen leaves first, in one of nine ways:
+
+| Effect | What the caller sees |
+|---|---|
+| Fade | The old screen fades to black and the new one fades in |
+| Sliding doors | The old screen splits down the middle and the halves slide apart |
+| Dissolve | The old screen breaks up into dots; the new one appears darkest colors first |
+| TV off, TV on | The picture collapses to a line and a dot, then the new one flashes on |
+| Blinds | Black closes over the old screen in bands |
+| Curtain | Black closes in from both sides |
+| Iris | Black closes in from all four edges |
+| Gray to color | The new screen appears in shades of gray, then its colors come in |
+| Drop away | The old screen falls out of the bottom |
+
+**Windows:** dialogs and pop-up forms open with an outline that zooms out from the middle to the window's
+size before the window is drawn.
+
+**Settings (Control Panel > Settings, both live):**
+
+| Setting | Notes |
+|---|---|
+| Screen effects | **Showcase** (the default: a different effect each time), any one of the nine, or **Off** (screens simply change) |
+| Effect speed | Quick, Normal (the default), Slow or Very slow: how long each step of an effect lasts |
+
+**Each member can switch effects off for themselves:** Your Settings, key **V** ("FX: On" / "FX: Off").
+
+Good to know: an effect is skipped when the same screen is drawn again (a list refreshing, say), and inside
+a game only the first screen gets one, so games stay fast. Effects add a fraction of a second to each
+change of screen; choose Quick or Off for callers on slow connections.
+
+## Version and error reports
+
+**The version on the welcome screen (2.38.1).** The welcome screen shows the software version and the day it
+was built, small, in the bottom right corner, for example `RipScout BBS 2.38.2 - built Dec 6, 2026`. It is
+the quick way to tell which build a board (or a phone) is really running. **Control Panel > Settings > Show
+version on welcome screen** switches it off or on, live.
+
+**Error reports (2.38.1).** If the board hits an error while a caller is using it, only that caller is
+affected: they are told the board hit an error and are disconnected, and the board keeps running for everyone
+else. A card appears on the Control Panel's **Dashboard** with when it happened, the version, who the caller
+was, what they were doing and where in the program it went wrong, and a **Copy report** button. Reports are
+also added to `crash.log` in the data folder and noted in the Audit Trail. If you ask for help with a
+problem, paste the copied report: it is what pinpoints the cause.
 
 ## RIP Art Gallery
 
@@ -919,6 +985,21 @@ How the board logs in to the camera:
 deletes a letter it stays in the recipient's mailbox, and the board erases it completely only once both of
 them have deleted it for good. Letters sent before 2.15 also show in their sender's Sent Items. Members can
 also read and send email from Teleconference (`/E`, `/Ennn`, `/ER`).
+
+**The address book (2.38.2): names are suggested as you type.** In **Write a Letter**, the caller starts
+typing in the **To** box and a list of matching members drops down under it, up to six, each with where they
+are from. The list updates on every key.
+
+- **What comes first:** names that start with what was typed, then names where a later word starts with it
+  (typing `tw` finds Mark Twain), then names that merely contain it. Within each group, the members who
+  called most recently come first. Locked accounts and the caller's own name are not offered.
+- **Choosing:** **Down** and **Up** move through the list, **Tab** or **Enter** takes the highlighted name
+  (or the best match when nothing is highlighted), **Esc** closes the list and keeps what was typed, and
+  with a mouse a click on a name takes it. If what was typed is already a member's exact name, Tab and
+  Enter leave it alone.
+- **On a networked board** the list also offers people who are online on other boards right now, as
+  `name@BOARDTAG`, and after an `@` it finishes the board's tag.
+- It is drawn in plain RIPscrip, so it works in any RIP terminal. There is nothing to set up.
 
 ## Avatars
 
@@ -1121,8 +1202,12 @@ address, the same way you would for a PC. Give the phone a fixed address in your
 working. Cell (mobile data) networks almost always block callers coming in, so run the board on Wi-Fi.
 
 **Things that are different on a phone:**
-- **The telnet port** is set on the app's screen and must be 1024 or higher (Android doesn't let apps use
-  port 23). After changing it, tap Stop and Start.
+- **The telnet port** must be 1024 or higher (Android doesn't let apps use port 23). You can change it in
+  either place: in the box on the app's screen (it is saved as you type; if the board is running, tap Stop
+  and then Start to use it), or in the Control Panel's Settings, where it changes live. Since 2.36.2 the
+  two always agree: the board's own saved setting is the one that counts, and the app's screen shows it.
+  (Before 2.36.2 a port saved in the Control Panel went back to the app's old number, usually 2323, the
+  next time the board started.)
 - **Updates:** Android never installs an update by itself, but the app finds it and fetches it. Each time you
   open the RipscoutBBS app it checks for a new version (the **Check for updates** button answers with a
   message either way); when there is one, the button reads **Update to version X**. In the Control Panel,
@@ -1676,6 +1761,7 @@ with **Save a copy**.
 | `files.json`, `files\` | The File Libraries list and the files themselves (one folder per library) |
 | `mail.json` | Email between members |
 | `themes\` | Theme packs you made or imported with the Theme Pack Maker (one `.rstheme` file each) |
+| `crash.log` | Error reports (see *Version and error reports*); empty or missing when there have been none |
 | `audit.log` | The audit trail (one entry per line; `audit-old.log` holds older ones) |
 | `usenet\seen.json` | Usenet: Message-IDs already filed (duplicate check) |
 | `qwk\seen.json` | QWK networks: messages already filed or sent (duplicate check) |
@@ -1695,6 +1781,9 @@ leave a half-written file behind. To restore a backup, close the board, copy the
 | Outside callers can't connect but local ones can | Check the firewall rule and router forwarding; try a port other than 23 |
 | Forgot the Sysop password | Close the board. In `users.json`, set another staff account's `"level"` to 100, log in as that account and reset the Sysop password. If there is no other staff account, rename `users.json` to start a fresh user list (the boards and settings are kept) |
 | "All lines are busy" | Raise Max nodes in Board Settings |
+| A caller was dropped with "Sorry - the board hit an error and has to hang up" | The Dashboard has an error report card: press Copy report and send it in. The board itself kept running. See *Version and error reports* |
+| No transitions between screens | Check the version in the corner of the welcome screen (effects need 2.38.0 or newer), that Settings > Screen effects is not Off, and that the member's own Your Settings > FX is On |
+| The phone's port went back to 2323 | Fixed in 2.36.2. Update the app, then set the port once more |
 | Echomail says "cannot reach the hub" | Check the hub host and port with the hub's sysop. Some networks use a port other than 24554 |
 | Echomail says "hub refused the password" | Re-type the session password exactly as the hub's sysop gave it (it is case-sensitive) |
 | An echo arrives but no area appears | New echoes is set to "ignore": give an area that echo tag, or change the setting |
