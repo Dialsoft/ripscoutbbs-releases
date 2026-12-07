@@ -1,3 +1,22 @@
+# RipscoutBBS 2.38.0
+
+## Screen effects: transitions and zooming windows, in standard RIPscrip
+Everything here is plain RIPscrip 1.54 that any RIP terminal can show. No extensions.
+
+- **Screens no longer paint in front of the caller.** A new screen is drawn with every color set to black,
+  so it is painted unseen, and then its colors are switched on: as a fade, "developing" darkest colors
+  first, or in shades of gray that bloom into color.
+- **Nine ways for the old screen to leave:** Fade, Sliding doors (the picture splits down the middle and its
+  halves slide apart), Dissolve, TV off/TV on, Blinds, Gray to color, Curtain, Drop away (the picture falls
+  out of the bottom) and Iris. Doors and Drop move the real picture using RIP's copy-and-stamp commands, so
+  they cost only a few bytes a step.
+- **Showcase** (the default) uses a different one each time.
+- **Pop-up windows zoom open** out of their own middle.
+- A transition runs when a caller moves to a different screen, not when the same screen is painted again,
+  and in a game only for its first screen.
+- **Settings > Screen effects** picks the style or Off; **Effect speed** is Quick, Normal, Slow or Very slow.
+  Live. Each member can switch effects off for themselves: Your Settings > FX.
+
 # RipscoutBBS 2.37.0
 
 ## New game: Chinfighter (BBS Edition)
