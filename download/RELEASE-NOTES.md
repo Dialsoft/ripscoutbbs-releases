@@ -1,3 +1,15 @@
+# RipscoutBBS 2.38.3
+
+- **MRC Chat setup inside the BBS.** Sysop Admin > Networks now has an **MRC Chat** button, so you can set
+  MRC up while logged in to the board as a caller, not only at the Control Panel. It has the same settings:
+  Turn On / Turn Off, hub address, port, starting room, board website, board description and encryption.
+  Click a row to change it. The screen shows whether the board is connected (and why not, in plain words),
+  how many boards, rooms and people are on the network, and which of your callers are in MRC Chat.
+  **Refresh** updates it, **Defaults** puts the hub settings back, **Help** explains MRC. All live.
+- **MRC settings changes are picked up at once.** If the board could not reach the hub and you corrected a
+  setting, it used to wait out its pause (up to two minutes) before trying again and kept showing the old
+  error. It now tries the new settings within a couple of seconds, from either place.
+
 # RipscoutBBS 2.38.2
 
 - **Email address book: names are suggested as you type.** In Write a Letter, start typing in the To box
