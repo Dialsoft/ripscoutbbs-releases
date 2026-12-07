@@ -1,3 +1,14 @@
+# RipscoutBBS 2.38.1
+
+- **The welcome screen shows the version and build date**, small in the bottom corner (for example
+  "RipScout BBS 2.38.1 - built Dec 6, 2026"), so you can see at a glance which build a board is running.
+  Settings > "Show version on welcome screen" switches it off. Live.
+- **Error reports.** If the board hits an error while a caller is using it, that caller is told and
+  disconnected, the board keeps running, and a report (when, which version, who, what they were doing,
+  where it went wrong) appears on the Control Panel's Dashboard with a Copy report button. Reports are also
+  kept in crash.log in the data folder.
+- Fixed a way the Teleconference room list could fail with a very long line code.
+
 # RipscoutBBS 2.38.0
 
 ## Screen effects: transitions and zooming windows, in standard RIPscrip
