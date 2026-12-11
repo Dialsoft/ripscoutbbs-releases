@@ -1,3 +1,14 @@
+# RipscoutBBS 2.38.4
+
+- **SyncTERM callers are now told how to switch RIP on.** SyncTERM does RIPscrip, but only for directory
+  entries where the caller has set **RIP** to **RIPv1**. It is Off by default, and while it is Off SyncTERM
+  does not answer the board's "are you RIP?" check, so it looked like a terminal with no RIP at all. The
+  board cannot switch it on from its end. It now recognizes SyncTERM and shows its exact steps: hang up,
+  highlight the board in SyncTERM's directory, press F2, set Screen Mode to EGA 80x25 and RIP to RIPv1, and
+  call again. Other terminals see the general instructions, which now mention SyncTERM as well.
+- The SyncTERM wording is yours to change: Control Panel > Texts > Terminals without RIPscrip > "How to get
+  RIPscrip in SyncTERM".
+
 # RipscoutBBS 2.38.3
 
 - **MRC Chat setup inside the BBS.** Sysop Admin > Networks now has an **MRC Chat** button, so you can set
