@@ -1,3 +1,19 @@
+# RipscoutBBS 2.38.6
+
+The board was checked against the RIPscrip 1.54 reference (github.com/RealDeuce/remote-imaging-protocol),
+command by command. Everything it sends matched the reference; these are the changes that came out of it.
+
+- **Pure RIPscrip for every terminal but DialComm.** The drag-and-drop hints (dragging cards in Solitaire,
+  dropping files to upload) are DialComm's own addition, not part of RIPscrip. They used to be sent to every
+  terminal; now only DialComm gets them. RIPterm, SyncTERM and the rest receive standard RIPscrip 1.54 only.
+  Nothing changes for DialComm callers.
+- **The board notes which RIPscrip each caller's terminal speaks.** The "Logged in" entry in the Audit Trail
+  now ends with it, for example "RIPscrip 1.54 (DialComm)", "RIPscrip 1.54" (RIPterm, SyncTERM in RIPv1) or
+  "RIPscrip 3.00" (SyncTERM in RIPv3).
+- **A warning if a screen has too many clickable areas.** RIPscrip terminals keep at most 128 buttons and
+  mouse fields at a time. If a screen ever defines more, the board's log says which one. None of the
+  screens checked does.
+
 # RipscoutBBS 2.38.5
 
 Fixes for callers using the original RIPterm 1.54 (and terminals that behave like it), from caller feedback.
