@@ -1,3 +1,20 @@
+# RipscoutBBS 2.38.5
+
+Fixes for callers using the original RIPterm 1.54 (and terminals that behave like it), from caller feedback.
+
+- **No more endless redrawing on screens with a selected choice.** RIPterm sends a button's command by itself
+  when the button arrives already selected. On screens that redraw after each command that never stopped:
+  Showcase 4/8 (Buttons & Input), Your Settings, the polls and several Sysop Admin pickers redrew over and
+  over and flooded the connection. The board no longer sends that flag at all; it draws the pressed look of
+  the selected choice itself, so the screens look the same and nothing is sent until the caller clicks.
+- **Showcase 4/8 keeps your choices.** Clicking a button there now changes only the result line, so the radio
+  and checkbox choices the caller makes stay put. Nothing starts selected.
+- **Text blocks no longer run past their boxes.** Showcase 7/8 (Text Blocks) sent the large fonts more lines
+  than their boxes hold, and RIPterm drew the extra lines over the boxes and buttons below. The board now
+  counts how many lines fit each font (the font's height plus 3 pixels a line, as RIPterm spaces them) and
+  sends no more than that. The same rule now protects the News page and the rules box on the sign-up screen;
+  if a text is too long for its box, it ends in "...".
+
 # RipscoutBBS 2.38.4
 
 - **SyncTERM callers are now told how to switch RIP on.** SyncTERM does RIPscrip, but only for directory
