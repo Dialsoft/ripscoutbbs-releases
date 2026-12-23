@@ -1,3 +1,13 @@
+# RipscoutBBS 2.38.7
+
+- **Sysop Admin screen cleaned up.** The tiles no longer sit on top of the panel's title bar, and the small
+  captions that ran out of their tiles ("Version ..., auto-update" and "Link Teleconference to boards", which
+  spilled onto the tile beside it) now fit. The Networks tile mentions MRC Chat.
+- **Title bars: the pattern no longer runs through the words.** On any window whose title was longer than
+  half the bar, the patterned right half was drawn through the end of the title. The pattern now starts
+  after the title. This affected about twenty screens.
+- **Chat Links:** the note beside the link port no longer runs underneath the Tag and Port buttons.
+
 # RipscoutBBS 2.38.6
 
 The board was checked against the RIPscrip 1.54 reference (github.com/RealDeuce/remote-imaging-protocol),
