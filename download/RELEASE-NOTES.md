@@ -1,3 +1,25 @@
+# RipscoutBBS 2.38.8
+
+- **A new Windows installer, built on the Dialsoft installer kit.** Setup now looks and works like the
+  other Dialsoft installers: the animated Dialsoft logo, a row of steps across the top, and plain pages.
+  - **The folder page checks as you type:** whether the folder already holds a board ("Setup keeps all of
+    it"), which version is there and what it will be updated to, whether the board is running, and whether
+    the drive has room. A running board no longer has to be closed first; Setup asks it to shut down.
+  - **Three boxes on that page** replace the old components page: desktop shortcut, Windows Firewall rule,
+    and start the board when Windows starts. On an update they start the way your board is set up now, so
+    a shortcut you removed is not put back.
+  - **The finish page** lists what to do next on a new board, can start the board, and links to the
+    release notes, which are now installed with the program (RipscoutBBS.RLN) along with the Sysop Guide
+    as a PDF.
+  - **Uninstalling** says what goes and what stays. The board's data is only deleted when you tick the
+    box, and it asks again first.
+  - **Settings > Apps** shows the board as "RipScout BBS" by Dialsoft with its version and size. The Start
+    menu shortcuts are now in a "Dialsoft" group.
+  - **Updating an existing board:** run the new Setup over it. It finds the board's folder, keeps all
+    data, and replaces the old uninstaller, Start menu folder and Apps entry, so nothing is listed twice.
+  - Silent install still works: `RipscoutBBS-Setup.exe /S` (add `/D=folder` to choose the folder).
+- The board program itself is unchanged from 2.38.7 apart from the version number.
+
 # RipscoutBBS 2.38.7
 
 - **Sysop Admin screen cleaned up.** The tiles no longer sit on top of the panel's title bar, and the small
